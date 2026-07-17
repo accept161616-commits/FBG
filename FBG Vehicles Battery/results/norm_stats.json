@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "description": "Z-score normalization statistics for DynOptic-RWKV inference"
+  },
+  "stats": {
+    "delta_lambda": {
+      "mean": 3.2723901366438213e-10,
+      "std": 1.8924849187751391e-10
+    },
+    "T_true": {
+      "mean": 10.334189414978027,
+      "std": 7.354930877685547
+    },
+    "epsilon_true": {
+      "mean": 0.00017501151887699962,
+      "std": 0.00010322527668904513
+    },
+    "Q": {
+      "mean": 62362.90625,
+      "std": 169885.8125
+    },
+    "current": {
+      "mean": 1.47873854637146,
+      "std": 29.052974700927734
+    }
+  }
+}

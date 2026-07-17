@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: If you use this software, please cite our manuscript.
+title: "FBG-PhysNet: Single-fibre internal observability in lithium-ion batteries"
+authors:
+  - family-names: KO
+    given-names: Nok
+  - family-names: Ma
+    given-names: Zhiqin
+  - family-names: Chen
+    given-names: Yanyao
+  - family-names: Yu
+    given-names: Changyuan
+    email: changyuan.yu@polyu.edu.hk
+preferred-citation:
+  type: article
+  title: "Single-fibre internal observability in lithium-ion batteries"
+  authors:
+    - family-names: KO
+      given-names: Nok
+    - family-names: Ma
+      given-names: Zhiqin
+    - family-names: Chen
+      given-names: Yanyao
+    - family-names: Yu
+      given-names: Changyuan

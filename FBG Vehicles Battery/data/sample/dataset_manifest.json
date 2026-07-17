@@ -1,0 +1,3337 @@
+{
+  "meta": {
+    "description": "Raw FBG training dataset manifest \u2014 catalog of all .npz signal files",
+    "dataset_path": "Optical Energy/data/trained_data-20260407-224008/",
+    "format": "NumPy compressed (.npz), binary",
+    "note": "Raw data is stored as binary .npz (NOT JSON). This manifest provides metadata and statistics per file.",
+    "total_files": 60,
+    "total_timesteps": 4813500,
+    "total_duration_hours": 13.37,
+    "total_size_gb": 0.308,
+    "sampling_rate_hz": 100,
+    "channels": [
+      "delta_lambda",
+      "delta_lambda_clean",
+      "T_true",
+      "epsilon_true",
+      "Q",
+      "current",
+      "time",
+      "soc",
+      "voltage",
+      "overpotential",
+      "epsilon_lithiation",
+      "c_s_surface",
+      "c_s_average",
+      "Q_ohm",
+      "Q_rxn",
+      "Q_rev",
+      "run_id"
+    ],
+    "sliding_windows_128_32": 150225,
+    "training_epochs": 47,
+    "total_training_sample_steps": 7060575
+  },
+  "files": [
+    {
+      "filename": "0000_UDDS_rep0.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep0",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_mb": 8.77,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 4.21103901748765e-10,
+          "std": 1.6409910930104132e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 15.0693,
+          "std": 6.2429,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.0002088272012770176,
+          "std": 8.072465425357223e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 70300.3594,
+          "std": 74652.3047,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 1.1465,
+          "std": 31.9301,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0001_UDDS_rep1.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep1",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_mb": 8.77,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.5286704114234624e-10,
+          "std": 1.8439841320549988e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 15.0669,
+          "std": 6.4218,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.0001524046529084444,
+          "std": 9.522527398075908e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 71294.3828,
+          "std": 76530.1016,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.1123,
+          "std": 32.1555,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0002_UDDS_rep2.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep2",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_mb": 8.77,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 4.0223177566467427e-10,
+          "std": 1.8870507934032332e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 15.3051,
+          "std": 6.1723,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00019104164675809443,
+          "std": 0.00010108938295161352,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 70677.9844,
+          "std": 76721.4453,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 1.3428,
+          "std": 32.084,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0003_UDDS_rep3.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep3",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_mb": 8.77,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.709589024847304e-10,
+          "std": 1.7202020363704662e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 14.8564,
+          "std": 6.6188,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00016929407138377428,
+          "std": 8.384447573916987e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 71158.6016,
+          "std": 75527.0234,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.0284,
+          "std": 32.1007,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0004_UDDS_rep4.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep4",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_mb": 8.77,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.6160877070479103e-10,
+          "std": 1.4875486953336292e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 14.7214,
+          "std": 6.4843,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00016283172590192407,
+          "std": 6.696061609545723e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 70020.0312,
+          "std": 77623.6797,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.281,
+          "std": 31.7906,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0005_UDDS_rep5.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep5",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_mb": 8.77,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.948155691269051e-10,
+          "std": 1.591100029507686e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 15.4825,
+          "std": 6.2984,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00018323975382372737,
+          "std": 7.656548405066133e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 71348.8125,
+          "std": 78861.8516,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.3899,
+          "std": 32.1952,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0006_UDDS_rep6.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep6",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_mb": 8.77,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 4.475744497245415e-10,
+          "std": 1.7339146785033677e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 15.3406,
+          "std": 6.1108,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00022821193851996213,
+          "std": 8.949973562266678e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 71274.3359,
+          "std": 81545.0156,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 1.776,
+          "std": 32.248,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0007_UDDS_rep7.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep7",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_mb": 8.77,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.7210287628930416e-10,
+          "std": 1.5169303313466997e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 14.7105,
+          "std": 6.3162,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.0001716078695608303,
+          "std": 7.065469981171191e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 69866.6172,
+          "std": 76222.1016,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.5471,
+          "std": 31.742,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0008_UDDS_rep8.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep8",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_mb": 8.77,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.7045869150098554e-10,
+          "std": 1.4700546335788545e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 14.9736,
+          "std": 6.1882,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00016781275917310268,
+          "std": 6.803949509048834e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 70444.8594,
+          "std": 77372.9609,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.335,
+          "std": 31.8889,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0009_UDDS_rep9.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep9",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_mb": 8.77,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 4.0491637820494475e-10,
+          "std": 1.663850168753811e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 14.9938,
+          "std": 6.6014,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00019614283519331366,
+          "std": 7.949199789436534e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 70933.5469,
+          "std": 78392.0625,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.6379,
+          "std": 32.1044,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0010_UDDS_rep10.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep10",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_mb": 8.77,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 4.09836414805298e-10,
+          "std": 2.0647648868443724e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 14.6078,
+          "std": 6.5416,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00020376396423671395,
+          "std": 0.00011220921442145482,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 69240.25,
+          "std": 75821.5547,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 1.6395,
+          "std": 31.6942,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0011_UDDS_rep11.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep11",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_mb": 8.77,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.9226458192764824e-10,
+          "std": 1.6195259022744324e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 14.8388,
+          "std": 6.5961,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00018709524010773748,
+          "std": 7.609335443703458e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 71285.1484,
+          "std": 79568.6172,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.5761,
+          "std": 32.1874,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0012_UDDS_rep12.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep12",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_mb": 8.77,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.579540275300275e-10,
+          "std": 1.7624160464357885e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 14.849,
+          "std": 6.24,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00015863314911257476,
+          "std": 9.036982373800129e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 71278.6094,
+          "std": 78035.3516,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -0.1381,
+          "std": 32.0686,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0013_UDDS_rep13.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep13",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_mb": 8.77,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.6659678070982693e-10,
+          "std": 1.8786525113334562e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 14.9491,
+          "std": 6.4203,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00016483278886880726,
+          "std": 9.798355313250795e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 71787.125,
+          "std": 75850.7734,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.0954,
+          "std": 32.2712,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0014_UDDS_rep14.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep14",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_mb": 8.77,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.6338615450048906e-10,
+          "std": 1.7790235951054e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 14.793,
+          "std": 6.4498,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00016363545728381723,
+          "std": 8.980584243545309e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 69764.2891,
+          "std": 73809.3516,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.165,
+          "std": 31.7117,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0015_WLTP_rep0.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep0",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_mb": 11.52,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 2.749355465514469e-10,
+          "std": 1.8577925309237742e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 5.8813,
+          "std": 5.1705,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00017296412261202931,
+          "std": 0.00011068139428971335,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 35777.8984,
+          "std": 49948.6367,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.8916,
+          "std": 21.45,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0016_WLTP_rep1.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep1",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_mb": 11.52,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 2.749243332988982e-10,
+          "std": 1.857451414899458e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 5.8809,
+          "std": 5.1702,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00017296023725066334,
+          "std": 0.00011067856394220144,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 35775.6797,
+          "std": 49945.8086,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.8916,
+          "std": 21.45,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0017_WLTP_rep2.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep2",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_mb": 11.52,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 2.748992700141173e-10,
+          "std": 1.8563793557913044e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 5.8806,
+          "std": 5.17,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00017295776342507452,
+          "std": 0.00011067682498833165,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 35774.2852,
+          "std": 49944.0391,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.8916,
+          "std": 21.45,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0018_WLTP_rep3.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep3",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_mb": 11.52,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 2.7494090337754074e-10,
+          "std": 1.8571624793572994e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 5.8816,
+          "std": 5.1707,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.0001729669311316684,
+          "std": 0.00011068342428188771,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 35779.5117,
+          "std": 49950.6797,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.8916,
+          "std": 21.45,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0019_WLTP_rep4.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep4",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_mb": 11.52,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 2.74945288758488e-10,
+          "std": 1.8573131921328923e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 5.8819,
+          "std": 5.171,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00017297049635089934,
+          "std": 0.00011068597086705267,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 35781.5273,
+          "std": 49953.2383,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.8916,
+          "std": 21.45,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0020_WLTP_rep5.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep5",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_mb": 11.52,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 2.749104555110904e-10,
+          "std": 1.8566462256508487e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 5.8805,
+          "std": 5.1699,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00017295625002589077,
+          "std": 0.0001106757263187319,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 35773.418,
+          "std": 49942.9375,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.8916,
+          "std": 21.45,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0021_WLTP_rep6.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep6",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_mb": 11.52,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 2.749021288384057e-10,
+          "std": 1.8571254256638525e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 5.8805,
+          "std": 5.1699,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.0001729563227854669,
+          "std": 0.00011067578452639282,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 35773.4609,
+          "std": 49942.9961,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.8916,
+          "std": 21.45,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0022_WLTP_rep7.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep7",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_mb": 11.52,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 2.7493599064065677e-10,
+          "std": 1.856403364364212e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 5.8806,
+          "std": 5.17,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00017295769066549838,
+          "std": 0.00011067674495279789,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 35774.2305,
+          "std": 49943.9727,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.8916,
+          "std": 21.45,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0023_WLTP_rep8.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep8",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_mb": 11.52,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 2.7499261201491265e-10,
+          "std": 1.8579268679097538e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 5.8839,
+          "std": 5.1727,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.0001729906362015754,
+          "std": 0.00011070047185057774,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 35793.0039,
+          "std": 49967.8242,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.8916,
+          "std": 21.45,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0024_WLTP_rep9.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep9",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_mb": 11.52,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 2.7494462262467323e-10,
+          "std": 1.8569440429772044e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 5.882,
+          "std": 5.1711,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00017297152953688055,
+          "std": 0.00011068661842728034,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 35782.0977,
+          "std": 49953.957,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.8916,
+          "std": 21.45,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0025_WLTP_rep10.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep10",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_mb": 11.52,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 2.7499649779549884e-10,
+          "std": 1.8575717353197518e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 5.8843,
+          "std": 5.1729,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00017299395403824747,
+          "std": 0.00011070286564063281,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 35794.8945,
+          "std": 49970.2227,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.8916,
+          "std": 21.45,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0026_WLTP_rep11.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep11",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_mb": 11.52,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 2.7500909882682834e-10,
+          "std": 1.8578982796668697e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 5.8843,
+          "std": 5.173,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.0001729943323880434,
+          "std": 0.0001107031202991493,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 35795.1016,
+          "std": 49970.4883,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.8916,
+          "std": 21.45,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0027_WLTP_rep12.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep12",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_mb": 11.52,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 2.7491450782513027e-10,
+          "std": 1.8570840698561852e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 5.8805,
+          "std": 5.1699,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00017295614816248417,
+          "std": 0.00011067566811107099,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 35773.3672,
+          "std": 49942.875,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.8916,
+          "std": 21.45,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0028_WLTP_rep13.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep13",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_mb": 11.52,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 2.7498961441274616e-10,
+          "std": 1.8575248283969614e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 5.8836,
+          "std": 5.1724,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00017298691091127694,
+          "std": 0.00011069778702221811,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 35790.8789,
+          "std": 49965.125,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.8916,
+          "std": 21.45,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0029_WLTP_rep14.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep14",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_mb": 11.52,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 2.7492047527388763e-10,
+          "std": 1.8567683501835575e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 5.8805,
+          "std": 5.1699,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00017295668658334762,
+          "std": 0.00011067605373682454,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 35773.668,
+          "std": 49943.2617,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 0.8916,
+          "std": 21.45,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0030_highway_overtake_rep0.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep0",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_mb": 0.2,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.089989653037861e-10,
+          "std": 1.3832091028120885e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 8.1643,
+          "std": 3.5913,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00018005367019213736,
+          "std": 8.129483467200771e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 892378.875,
+          "std": 1146216.375,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 79.4146,
+          "std": 66.4682,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0031_highway_overtake_rep1.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep1",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_mb": 0.2,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.0911356807550305e-10,
+          "std": 1.3844100865689768e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 8.1663,
+          "std": 3.5922,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00018007433391176164,
+          "std": 8.130374772008508e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 892604.3125,
+          "std": 1146505.25,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 79.4146,
+          "std": 66.4682,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0032_highway_overtake_rep2.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep2",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_mb": 0.2,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.0902586045655767e-10,
+          "std": 1.3835407819406953e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 8.1639,
+          "std": 3.5912,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00018005009042099118,
+          "std": 8.12932921689935e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 892339.8125,
+          "std": 1146166.25,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 79.4146,
+          "std": 66.4682,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0033_highway_overtake_rep3.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep3",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_mb": 0.2,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.0932739703004586e-10,
+          "std": 1.3856316094518206e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 8.1687,
+          "std": 3.5932,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00018009805353358388,
+          "std": 8.131399226840585e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 892863.3125,
+          "std": 1146836.875,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 79.4146,
+          "std": 66.4682,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0034_highway_overtake_rep4.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep4",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_mb": 0.2,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.0908350878711133e-10,
+          "std": 1.383685666045409e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 8.1659,
+          "std": 3.592,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00018006992468144745,
+          "std": 8.130184869514778e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 892556.125,
+          "std": 1146443.625,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 79.4146,
+          "std": 66.4682,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0035_highway_overtake_rep5.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep5",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_mb": 0.2,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.091414901845724e-10,
+          "std": 1.383273773303273e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 8.164,
+          "std": 3.5912,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00018005078891292214,
+          "std": 8.129359048325568e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 892347.3125,
+          "std": 1146176.0,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 79.4146,
+          "std": 66.4682,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0036_highway_overtake_rep6.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep6",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_mb": 0.2,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.0911997961347026e-10,
+          "std": 1.3850015578853458e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 8.1662,
+          "std": 3.5922,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00018007341714110225,
+          "std": 8.13033475424163e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 892594.1875,
+          "std": 1146492.25,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 79.4146,
+          "std": 66.4682,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0037_highway_overtake_rep7.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep7",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_mb": 0.2,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.090095679336713e-10,
+          "std": 1.3867129666778055e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 8.1653,
+          "std": 3.5917,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00018006368190981448,
+          "std": 8.129915659083053e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 892488.1875,
+          "std": 1146356.375,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 79.4146,
+          "std": 66.4682,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0038_highway_overtake_rep8.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep8",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_mb": 0.2,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.0886884716530005e-10,
+          "std": 1.3830168954509503e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 8.1652,
+          "std": 3.5917,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00018006340542342514,
+          "std": 8.129896741593257e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 892484.4375,
+          "std": 1146351.875,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 79.4146,
+          "std": 66.4682,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0039_highway_overtake_rep9.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep9",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_mb": 0.2,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.091129574528395e-10,
+          "std": 1.38338590582876e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 8.1648,
+          "std": 3.5915,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00018005877791438252,
+          "std": 8.129699563141912e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 892434.1875,
+          "std": 1146287.375,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 79.4146,
+          "std": 66.4682,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0040_highway_overtake_rep10.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep10",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_mb": 0.2,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.0903135606052956e-10,
+          "std": 1.383873987625961e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 8.1642,
+          "std": 3.5913,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.0001800533791538328,
+          "std": 8.129471098072827e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 892375.75,
+          "std": 1146212.25,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 79.4146,
+          "std": 66.4682,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0041_highway_overtake_rep11.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep11",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_mb": 0.2,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.091960298906571e-10,
+          "std": 1.3829853928726266e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 8.1657,
+          "std": 3.5919,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00018006785830948502,
+          "std": 8.130094647640362e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 892533.5,
+          "std": 1146414.625,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 79.4146,
+          "std": 66.4682,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0042_highway_overtake_rep12.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep12",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_mb": 0.2,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.0905017434079696e-10,
+          "std": 1.3827707034952397e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 8.1641,
+          "std": 3.5913,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.00018005243327934295,
+          "std": 8.129431080305949e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 892365.5625,
+          "std": 1146199.25,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 79.4146,
+          "std": 66.4682,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0043_highway_overtake_rep13.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep13",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_mb": 0.2,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.0896454839002274e-10,
+          "std": 1.383138742427903e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 8.164,
+          "std": 3.5912,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.0001800513855414465,
+          "std": 8.129383786581457e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 892353.875,
+          "std": 1146184.375,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 79.4146,
+          "std": 66.4682,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0044_highway_overtake_rep14.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep14",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_mb": 0.2,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 3.090491473844992e-10,
+          "std": 1.3841769397338055e-10,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 8.1651,
+          "std": 3.5917,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 0.0001800622121663764,
+          "std": 8.129846537485719e-05,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 892471.625,
+          "std": 1146335.5,
+          "unit": "W"
+        },
+        "current": {
+          "mean": 79.4146,
+          "std": 66.4682,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0045_emergency_braking_rep0.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep0",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_mb": 0.07,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 1.3799670607606007e-11,
+          "std": 8.67084268968421e-12,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 0.9972,
+          "std": 0.5247,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 2.466856130922679e-06,
+          "std": 1.0979480293826782e-06,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 330532.0,
+          "std": 955941.3125,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -17.9541,
+          "std": 54.3477,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0046_emergency_braking_rep1.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep1",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_mb": 0.07,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 1.4182060040224265e-11,
+          "std": 6.744920160589585e-12,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 0.997,
+          "std": 0.5246,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 2.4639298317197245e-06,
+          "std": 1.097812514672114e-06,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 330435.3125,
+          "std": 955660.375,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -17.9541,
+          "std": 54.3477,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0047_emergency_braking_rep2.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep2",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_mb": 0.07,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 1.4067714007581777e-11,
+          "std": 8.224126241129781e-12,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 0.9969,
+          "std": 0.5245,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 2.463189957779832e-06,
+          "std": 1.0977780675602844e-06,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 330410.875,
+          "std": 955589.125,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -17.9541,
+          "std": 54.3477,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0048_emergency_braking_rep3.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep3",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_mb": 0.07,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 1.4301480139033984e-11,
+          "std": 7.334470704389862e-12,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 0.997,
+          "std": 0.5246,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 2.463985538270208e-06,
+          "std": 1.0978138789141667e-06,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 330437.1875,
+          "std": 955665.25,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -17.9541,
+          "std": 54.3477,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0049_emergency_braking_rep4.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep4",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_mb": 0.07,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 1.412389996624519e-11,
+          "std": 7.526206220742626e-12,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 0.9972,
+          "std": 0.5247,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 2.4666985609655967e-06,
+          "std": 1.097940753425064e-06,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 330526.8125,
+          "std": 955926.25,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -17.9541,
+          "std": 54.3477,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0050_emergency_braking_rep5.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep5",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_mb": 0.07,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 1.4038645246294834e-11,
+          "std": 6.7342425039140785e-12,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 0.9976,
+          "std": 0.5249,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 2.4702674181753537e-06,
+          "std": 1.0981088962580543e-06,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 330644.75,
+          "std": 956268.875,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -17.9541,
+          "std": 54.3477,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0051_emergency_braking_rep6.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep6",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_mb": 0.07,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 1.4179879492814962e-11,
+          "std": 6.68722152305512e-12,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 0.9975,
+          "std": 0.5248,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 2.4691853468539193e-06,
+          "std": 1.0980576234942419e-06,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 330608.9688,
+          "std": 956164.9375,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -17.9541,
+          "std": 54.3477,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0052_emergency_braking_rep7.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep7",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_mb": 0.07,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 1.428819736137843e-11,
+          "std": 7.505866587986798e-12,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 0.9969,
+          "std": 0.5245,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 2.463301143507124e-06,
+          "std": 1.097783524528495e-06,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 330414.5625,
+          "std": 955600.0,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -17.9541,
+          "std": 54.3477,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0053_emergency_braking_rep8.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep8",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_mb": 0.07,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 1.4278073515172629e-11,
+          "std": 7.222009448804023e-12,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 0.997,
+          "std": 0.5246,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 2.464433919158182e-06,
+          "std": 1.0978342288581189e-06,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 330452.0,
+          "std": 955708.125,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -17.9541,
+          "std": 54.3477,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0054_emergency_braking_rep9.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep9",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_mb": 0.07,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 1.4430351011340825e-11,
+          "std": 8.136574747297232e-12,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 0.9969,
+          "std": 0.5245,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 2.4632461190776667e-06,
+          "std": 1.0977809097312274e-06,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 330412.75,
+          "std": 955594.625,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -17.9541,
+          "std": 54.3477,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0055_emergency_braking_rep10.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep10",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_mb": 0.07,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 1.4120050614851998e-11,
+          "std": 6.6797891003222976e-12,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 0.9969,
+          "std": 0.5245,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 2.4633850443933625e-06,
+          "std": 1.097786821446789e-06,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 330417.3125,
+          "std": 955607.75,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -17.9541,
+          "std": 54.3477,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0056_emergency_braking_rep11.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep11",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_mb": 0.07,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 1.4033571180127602e-11,
+          "std": 6.760325372417997e-12,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 0.9969,
+          "std": 0.5245,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 2.463297505528317e-06,
+          "std": 1.0977829560943064e-06,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 330414.4375,
+          "std": 955599.4375,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -17.9541,
+          "std": 54.3477,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0057_emergency_braking_rep12.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep12",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_mb": 0.07,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 1.4022761250787052e-11,
+          "std": 9.20280344984814e-12,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 0.9971,
+          "std": 0.5246,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 2.465261786710471e-06,
+          "std": 1.0978739055644837e-06,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 330479.3125,
+          "std": 955788.3125,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -17.9541,
+          "std": 54.3477,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0058_emergency_braking_rep13.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep13",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_mb": 0.07,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 1.4312428846252612e-11,
+          "std": 6.723893143656401e-12,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 0.9974,
+          "std": 0.5248,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 2.468691263857181e-06,
+          "std": 1.0980342040056712e-06,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 330592.625,
+          "std": 956117.5625,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -17.9541,
+          "std": 54.3477,
+          "unit": "A"
+        }
+      }
+    },
+    {
+      "filename": "0059_emergency_braking_rep14.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep14",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_mb": 0.07,
+      "channels": [
+        "delta_lambda",
+        "delta_lambda_clean",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "time",
+        "soc",
+        "cycle_name",
+        "voltage",
+        "overpotential",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "run_id"
+      ],
+      "stats": {
+        "delta_lambda": {
+          "mean": 1.4115480485854537e-11,
+          "std": 7.958263388563314e-12,
+          "unit": "m"
+        },
+        "T_true": {
+          "mean": 0.9971,
+          "std": 0.5246,
+          "unit": "K"
+        },
+        "epsilon_true": {
+          "mean": 2.465161287545925e-06,
+          "std": 1.0978692444041371e-06,
+          "unit": "m/m"
+        },
+        "Q": {
+          "mean": 330476.0,
+          "std": 955778.625,
+          "unit": "W"
+        },
+        "current": {
+          "mean": -17.9541,
+          "std": 54.3477,
+          "unit": "A"
+        }
+      }
+    }
+  ]
+}

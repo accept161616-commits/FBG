@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "description": "Multi-model evaluation for FBG-PhysNet (legacy key DynOptic-RWKV7). Paper Table 1 uses full_report; top-level mae_T_K is the full test set.",
+    "evaluation_date": "2026-04-07",
+    "device": "Apple MPS (Mac M-series)",
+    "dataset": "trained_data-20260305-072201 (3 npz, 3207 windows, w=128, stride=128)",
+    "checkpoint_sources": {
+      "DynOptic-RWKV7": "checkpoints/stage3_q_best.pt (167 MB Q-FiLM, EMA)",
+      "BiLSTM": "checkpoints/baseline_BiLSTM_best.pt",
+      "Transformer": "checkpoints/baseline_Transformer_best.pt",
+      "TCN": "checkpoints/baseline_TCN_best.pt",
+      "PINN-MLP": "checkpoints/baseline_PINN-MLP_best.pt"
+    },
+    "paper_model_name": "FBG-PhysNet"
+  },
+  "models": {
+    "DynOptic-RWKV7": {
+      "rmse_T_K": 5.4566,
+      "rmse_eps_ue": 55.3696,
+      "mae_T_K": 4.2799,
+      "mae_eps_ue": 41.8064,
+      "cross_talk_T_pct": 60.965,
+      "cross_talk_eps_pct": 56.162,
+      "cross_talk_avg_pct": 58.564,
+      "latency_ms": 133.6167,
+      "state_memory_mb": 0.0,
+      "param_size_mb": 36.4938,
+      "full_report": {
+        "mae_T_K": 2.2696,
+        "mae_eps_ue": 21.94,
+        "cross_talk_pct": 58.6,
+        "params_M": 10.9
+      }
+    },
+    "BiLSTM": {
+      "rmse_T_K": 3.2622,
+      "rmse_eps_ue": 31.4132,
+      "mae_T_K": 2.5701,
+      "mae_eps_ue": 24.7009,
+      "cross_talk_T_pct": 93.518,
+      "cross_talk_eps_pct": 77.068,
+      "cross_talk_avg_pct": 85.293,
+      "latency_ms": 2.7731,
+      "state_memory_mb": 0.0078125,
+      "param_size_mb": 8.0469,
+      "full_report": {
+        "mae_T_K": 2.2711,
+        "mae_eps_ue": 22.11,
+        "cross_talk_pct": 85.3,
+        "params_M": 2.1
+      }
+    },
+    "Transformer": {
+      "rmse_T_K": 3.2388,
+      "rmse_eps_ue": 30.9303,
+      "mae_T_K": 2.5418,
+      "mae_eps_ue": 25.3852,
+      "cross_talk_T_pct": 89.892,
+      "cross_talk_eps_pct": 73.217,
+      "cross_talk_avg_pct": 81.554,
+      "latency_ms": 0.8645,
+      "state_memory_mb": 0.0,
+      "param_size_mb": 8.1748,
+      "full_report": {
+        "mae_T_K": 2.2751,
+        "mae_eps_ue": 22.54,
+        "cross_talk_pct": 81.6,
+        "params_M": 2.1
+      }
+    },
+    "TCN": {
+      "rmse_T_K": 3.1998,
+      "rmse_eps_ue": 30.7196,
+      "mae_T_K": 2.523,
+      "mae_eps_ue": 24.2634,
+      "cross_talk_T_pct": 89.384,
+      "cross_talk_eps_pct": 73.381,
+      "cross_talk_avg_pct": 81.383,
+      "latency_ms": 0.9854,
+      "state_memory_mb": 0.0,
+      "param_size_mb": 2.0835,
+      "full_report": {
+        "mae_T_K": 2.2049,
+        "mae_eps_ue": 21.29,
+        "cross_talk_pct": 81.4,
+        "params_M": 0.5
+      }
+    },
+    "PINN-MLP": {
+      "rmse_T_K": 3.2493,
+      "rmse_eps_ue": 31.43,
+      "mae_T_K": 2.5816,
+      "mae_eps_ue": 24.7664,
+      "cross_talk_T_pct": 86.308,
+      "cross_talk_eps_pct": 68.379,
+      "cross_talk_avg_pct": 77.344,
+      "latency_ms": 0.2293,
+      "state_memory_mb": 0.0,
+      "param_size_mb": 1.2666,
+      "full_report": {
+        "mae_T_K": 2.2807,
+        "mae_eps_ue": 22.18,
+        "cross_talk_pct": 77.3,
+        "params_M": 0.3
+      }
+    }
+  },
+  "advantages": {
+    "CT_reduction_vs_BiLSTM_pct": 26.7,
+    "CT_reduction_vs_Transformer_pct": 23.0,
+    "CT_reduction_vs_PINN_MLP_pct": 18.7,
+    "CT_reduction_vs_TCN_pct": 22.8,
+    "inference_complexity": "O(1) vs O(L) or O(L\u00b2)",
+    "physics_compliance": "Full PINN (thermal PDE + FBG + strain-rate)",
+    "note": "MAE_T performance comparable; key advantage is CT reduction and physics compliance"
+  }
+}

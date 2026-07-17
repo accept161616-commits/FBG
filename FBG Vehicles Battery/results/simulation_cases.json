@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "description": "Pre-defined battery drive cycle simulation scenarios for FBG inference testing",
+    "sampling_rate_hz": 100,
+    "window_size": 128,
+    "fbg_wavelength_nm": 1550.0,
+    "sensor_config": {
+      "K_eps": 0.78,
+      "K_T": 7.22e-06,
+      "p_e": 0.22,
+      "alpha_f": 5.5e-07,
+      "xi": 6.67e-06
+    }
+  },
+  "cases": {
+    "UDDS": {
+      "name": "Urban Dynamometer Driving Schedule",
+      "description": "Stop-and-go city driving with frequent acceleration/braking",
+      "duration_s": 1.28,
+      "n_timesteps": 128,
+      "peak_current_A": 120,
+      "typical_T_range_K": [
+        296,
+        322
+      ],
+      "typical_eps_range_ue": [
+        -150,
+        250
+      ]
+    },
+    "WLTP": {
+      "name": "Worldwide Harmonized Light-duty Test Procedure",
+      "description": "Mixed driving: urban + suburban + highway segments",
+      "duration_s": 1.28,
+      "n_timesteps": 128,
+      "peak_current_A": 150,
+      "typical_T_range_K": [
+        295,
+        325
+      ],
+      "typical_eps_range_ue": [
+        -180,
+        300
+      ]
+    },
+    "Highway": {
+      "name": "Highway Constant-Speed",
+      "description": "Sustained high-speed driving with low thermal gradients",
+      "duration_s": 1.28,
+      "n_timesteps": 128,
+      "peak_current_A": 80,
+      "typical_T_range_K": [
+        298,
+        318
+      ],
+      "typical_eps_range_ue": [
+        -100,
+        180
+      ]
+    },
+    "FastCharge": {
+      "name": "DC Fast Charging (2C rate)",
+      "description": "High-rate charging scenario with rapid thermal rise",
+      "duration_s": 1.28,
+      "n_timesteps": 128,
+      "peak_current_A": 200,
+      "typical_T_range_K": [
+        298,
+        338
+      ],
+      "typical_eps_range_ue": [
+        -200,
+        350
+      ]
+    }
+  }
+}

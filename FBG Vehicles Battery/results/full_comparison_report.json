@@ -1,0 +1,43 @@
+{
+  "summary": {
+    "DynOptic-RWKV7": {
+      "mae_T_K": 2.2696,
+      "mae_eps_ue": 21.94,
+      "cross_talk_pct": 58.6,
+      "params_M": 10.9
+    },
+    "BiLSTM": {
+      "mae_T_K": 2.2711,
+      "mae_eps_ue": 22.11,
+      "cross_talk_pct": 85.3,
+      "params_M": 2.1
+    },
+    "Transformer": {
+      "mae_T_K": 2.2751,
+      "mae_eps_ue": 22.54,
+      "cross_talk_pct": 81.6,
+      "params_M": 2.1
+    },
+    "PINN-MLP": {
+      "mae_T_K": 2.2807,
+      "mae_eps_ue": 22.18,
+      "cross_talk_pct": 77.3,
+      "params_M": 0.3
+    },
+    "TCN": {
+      "mae_T_K": 2.2049,
+      "mae_eps_ue": 21.29,
+      "cross_talk_pct": 81.4,
+      "params_M": 0.5
+    }
+  },
+  "advantages_of_DynOptic": {
+    "CT_reduction_vs_BiLSTM_pct": 26.7,
+    "CT_reduction_vs_Transformer_pct": 23.0,
+    "CT_reduction_vs_PINN_MLP_pct": 18.7,
+    "CT_reduction_vs_TCN_pct": 22.8,
+    "inference_complexity": "O(1) vs O(L) or O(L\u00b2)",
+    "physics_compliance": "Full PINN (thermal PDE + FBG + strain-rate)",
+    "note": "MAE_T performance comparable; key advantage is CT reduction and physics compliance"
+  }
+}

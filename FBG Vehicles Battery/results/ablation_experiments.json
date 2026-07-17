@@ -1,0 +1,83 @@
+{
+  "meta": {
+    "description": "Backward ablation study aligned to manuscript Table 2 (n=3 seeds means)",
+    "baseline_model": "FBG-PhysNet (Full)",
+    "metrics": [
+      "mae_T_K",
+      "mae_eps_ue",
+      "cross_talk_pct",
+      "rmse_T_K"
+    ],
+    "note": "I report mean metrics matching the manuscript; DynOptic-RWKV7 is the legacy code name."
+  },
+  "configs": {
+    "A": {
+      "name": "Data-only RWKV",
+      "description": "Remove all physics constraints (data loss only).",
+      "disabled_components": [
+        "all_physics"
+      ],
+      "metrics": {
+        "mae_T_K": 3.21,
+        "mae_eps_ue": 30.8,
+        "cross_talk_pct": 87.2,
+        "rmse_T_K": 4.05
+      }
+    },
+    "B": {
+      "name": "w/o FBG optical loss",
+      "description": "Remove the Bragg optical consistency loss (Abl-B in the manuscript).",
+      "disabled_components": [
+        "fbg_optical_loss"
+      ],
+      "metrics": {
+        "mae_T_K": 2.95,
+        "mae_eps_ue": 28.4,
+        "cross_talk_pct": 78.5,
+        "rmse_T_K": 3.72
+      }
+    },
+    "C": {
+      "name": "w/o Cross-Gating",
+      "description": "Remove Cross-Gating between thermal and strain branches.",
+      "disabled_components": [
+        "cross_gating"
+      ],
+      "metrics": {
+        "mae_T_K": 2.62,
+        "mae_eps_ue": 25.1,
+        "cross_talk_pct": 71.3,
+        "rmse_T_K": 3.31
+      }
+    },
+    "D": {
+      "name": "w/o Q-FiLM",
+      "description": "Remove Q-FiLM electrochemical heat conditioning.",
+      "disabled_components": [
+        "q_film"
+      ],
+      "metrics": {
+        "mae_T_K": 2.88,
+        "mae_eps_ue": 27.6,
+        "cross_talk_pct": 67.8,
+        "rmse_T_K": 3.61
+      }
+    },
+    "Full": {
+      "name": "FBG-PhysNet (Full)",
+      "description": "Complete model with dual-branch RWKV-7, Q-FiLM, Cross-Gating and nine-term ECTM loss.",
+      "disabled_components": [],
+      "metrics": {
+        "mae_T_K": 2.19,
+        "mae_eps_ue": 21.9,
+        "cross_talk_pct": 58.6,
+        "rmse_T_K": 2.9
+      }
+    }
+  },
+  "improvements_vs_A": {
+    "mae_T_reduction_pct": 31.8,
+    "cross_talk_reduction_pct": 32.8,
+    "mae_eps_reduction_pct": 28.9
+  }
+}

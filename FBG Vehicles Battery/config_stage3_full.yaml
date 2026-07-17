@@ -1,0 +1,304 @@
+# =============================================================================
+# FBG-PhysNet configuration
+# Single-fibre internal observability for Li-ion batteries
+# Class/checkpoint legacy name: DynOptic-RWKV
+# =============================================================================
+
+# --- FBG Optical Sensor Parameters ---
+fbg:
+  lambda_B: 1550.0e-9        # Bragg wavelength [m]
+  p_e: 0.22                  # Effective photoelastic constant (silica)
+  alpha_f: 0.55e-6           # Thermal expansion of fiber [1/K]
+  xi: 6.67e-6                # Thermo-optic coefficient [1/K]
+  K_epsilon: 0.78            # (1 - p_e) strain sensitivity
+  K_T: 7.22e-6               # (alpha_f + xi) thermal sensitivity [1/K]
+  # noise_std: σ_λ [m], must match simulated Δλ noise (ECTM 1pm + FBG white 1pm + pink 0.5pm ≈ 2pm)
+  noise_std: 2.0e-12          # 2 pm; χ²≈1 at convergence
+  # If fbg_chi2_mean >> 10: scale mismatch. For debugging, temporarily raise to get χ²≈O(1):
+  # noise_std: 1.0e-11        # → σ_rel≈6.5e-6; χ²~1 when mean(|residual|)~6e-6
+  min_sigma_rel: 1e-6         # σ_rel floor [dimensionless]; σ_rel=σ_λ/λ_B ~ 1e-6 for 2pm
+  sampling_rate: 100.0        # Hz; must match 1/time_step (0.01 s ⇒ 100 Hz)
+
+# --- Battery Cell Parameters ---
+battery:
+  type: "NMC_pouch"
+  capacity: 50.0              # Ah
+  nominal_voltage: 3.7        # V
+  internal_resistance: 0.02   # Ohm (at 25°C)
+  # Thermal properties
+  rho: 2500.0                 # Density [kg/m³]
+  Cp: 1000.0                  # Specific heat [J/(kg·K)]
+  k_thermal: 1.0              # Thermal conductivity [W/(m·K)]
+  alpha_thermal: 4.0e-7       # Thermal diffusivity k/(rho*Cp) [m²/s]
+  T_ambient: 298.15           # Ambient temperature [K]
+  h_conv: 10.0                # Convective heat transfer coeff [W/(m²·K)]
+  # Mechanical properties
+  E_young: 1.0e9              # Young's modulus [Pa]
+  nu_poisson: 0.3             # Poisson's ratio
+  alpha_CTE: 10.0e-6          # Coefficient of thermal expansion [1/K]
+  alpha_lithiation: 0.05      # Lithiation expansion coefficient (ΔV/V per SOC)
+  # Geometry (simplified 1D through-thickness)
+  thickness: 0.01             # Cell thickness [m]
+  width: 0.1                  # Cell width [m]
+  height: 0.2                 # Cell height [m]
+
+# --- FBG-PhysNet Model Architecture ---
+model:
+  name: "DynOptic-RWKV"
+  fourier_embedding:
+    num_frequencies: 64
+    sigma: 10.0               # Fourier feature scale
+    include_input: true
+  rwkv:
+    d_model: 256              # SI + checkpoint (main-text "128" is a typo; H=4, d_head=64)
+    # num_layers is NOT read by DynOpticRWKV.from_config(); actual branch depth is
+    # controlled by dual_branch.thermal_layers and dual_branch.strain_layers below.
+    # Kept for documentation purposes only (standalone RWKV_Encoder default).
+    num_layers: 6
+    d_ff: 1024
+    dropout: 0.05
+    # RWKV-7 "Goose" matrix-state backbone (Formulas 31–32 from paper)
+    # Set use_rwkv7: true to activate. Requires full retraining from Stage 1.
+    # Matrix state S_t ∈ R^{d_head × d_head} per head → better T/ε decoupling.
+    use_rwkv7: true
+    rwkv7_num_heads: 4          # d_head = d_model / num_heads = 256/4 = 64
+  dual_branch:
+    thermal_layers: 4
+    strain_layers: 4
+    cross_gate_layers: 3
+    head_hidden: 128
+  temporal_fusion:
+    enabled: true
+    kernel_sizes: [3, 7, 15]
+  aggressive_upgrade:
+    enable_residual_learning: true
+    residual_lp_kernel: 9
+    enable_uncertainty_weighting: false
+    enable_hard_mining: false
+    hard_mining_alpha: 0.35
+  calibration:
+    enable_temperature_bias_calibration: true
+    max_temperature_bias_k: 5.0
+  input_window: 128           # Temporal window length
+  output_dim: 2               # [T, epsilon]
+
+# --- Physics Loss Weights ---
+# PDE/Energy use physics-based normalization L=E[(r/scale)²]; scale from batch Q.
+# Avoid 11-order imbalance that lets physics dominate gradients.
+loss:
+  lambda_data: 1.0              # Data MSE (dominant)
+  lambda_pde_thermal: 0.1       # Heat PDE (normalized) – comparable to data
+  # strain-rate bound: |dε/dt| ≤ epsilon_dot_max; single weight (no lambda_pde_strain)
+  lambda_strain_rate_bound: 0.01
+  lambda_fbg_consistency: 0.1   # FBG σ_rel-whitened χ²; scale O(1–100)
+  lambda_energy_conservation: 0.1   # Energy (normalized) – comparable to data
+  lambda_tikhonov: 1.0e-5       # Reduced: was 1e-4, Tikhonov was dominating data
+  lambda_smoothness: 0.001      # Smoothness regularisation (T/ε)
+  lambda_soc_feasibility: 0.1   # PINN: T, SOC feasibility
+  lambda_yield_strain: 0.1      # PINN: yield strain limit penalty
+  lambda_temperature_bias_reg: 1.0e-4  # Regularize learnable temperature offset (physical calibration)
+  epsilon_dot_max: 6.0e-4       # Maximum allowable strain rate [1/s] (tightened for stronger rate regularization)
+  epsilon_yield: 0.02           # Yield strain material limit
+
+# --- Training Configuration ---
+# Paper: physics-informed FBG reliability; all stages need FBG (Δλ = K_ε·Δε + K_T·ΔT).
+# Constraint: w_fbg×fbg_chi2 must not swamp data_term. fbg_chi2~265 at init → w_fbg≤0.0005 for Stage 1.
+training:
+  # Stage 1: Thermal pre-training — data_T primary, FBG present but small (paper: physics constraint)
+  stage1:
+    epochs: 25                   # Reduced from 50: mini-dataset (20 files) reaches good fit faster
+    val_every: 3                 # validate every 3 epochs (~33% faster overall)
+    lr: 5.0e-6                   # Reduced 10×: actual peak LR was ~1e-3 (20× amplification); now targets ~1e-4
+    scheduler: "cosine"
+    warmup_epochs: 5
+    patience: 20
+    adaptive_lr:
+      enable: true
+      max_lr: 1.2e-5             # Hard cap: prevents scheduler/adaptive drift above this value
+      min_lr: 2.0e-7
+      shrink_patience: 8         # Increased from 4: per-epoch improvement ~0.0003, avoid premature shrink
+      shrink_factor: 0.55
+      grow_patience: 4           # More patience before LR grows
+      grow_factor: 1.3           # Gentler grow factor
+      cooldown: 4
+      min_delta: 0.0003          # Fixed from 0.003: actual improvement is ~0.0003/epoch, was never triggering grow
+    freeze_strain: true
+    teacher_forcing:
+      use_gt_epsilon_for_fbg: true
+      use_gt_T_for_fbg: false
+    loss_overrides:
+      data_T: 1.0
+      data_eps: 0.0
+      fbg: 0.001                 # Halved: FBG chi2 was already near target (2.98)
+      pde: 0.005                 # Reduced 10×: PDE was 14% of total loss; target 2-5%
+      energy: 0.0
+      rate: 0.0
+      yield_strain: 0.0
+      soc_feasibility: 0.0
+      smooth: 0.005              # Halved
+      tikhonov: 1.0e-5
+      bias_reg: 1.0e-4
+  # Stage 2: Strain pre-training — data_eps primary, FBG + rate (paper: Module C physics)
+  stage2:
+    epochs: 15                   # Reduced from 30: strain branch converges quickly with frozen thermal
+    val_every: 3                 # validate every 3 epochs
+    lr: 1.0e-4
+    scheduler: "cosine"
+    warmup_epochs: 5
+    patience: 12
+    adaptive_lr:
+      enable: true
+      max_lr: 2.5e-4
+      min_lr: 5.0e-6
+      shrink_patience: 4
+      shrink_factor: 0.55
+      grow_patience: 3
+      grow_factor: 1.4
+      cooldown: 3
+      min_delta: 1.0e-7
+    freeze_thermal: true
+    teacher_forcing:
+      use_gt_epsilon_for_fbg: false
+      use_gt_T_for_fbg: true
+    loss_overrides:
+      data_T: 0.1
+      data_eps: 1.0
+      fbg: 0.004
+      pde: 0.0
+      energy: 0.0
+      rate: 0.08
+      yield_strain: 0.1
+      soc_feasibility: 0.0
+      smooth: 0.02
+      tikhonov: 0.0
+      bias_reg: 5.0e-5
+  # Stage 3: Joint fine-tuning — all params unfrozen, full physics
+  # Physics weights must be large enough to enforce PDE/energy/FBG constraints.
+  # monitor = stage3_composite: mae_T + 0.05*max(0, fbg_chi2 - 2) to balance data + physics.
+  stage3:
+    epochs: 45                   # Full fine-tune: 45 base epochs with 60-file dataset for production quality
+    val_every: 2                 # validate every 2 epochs (more frequent in final stage for precision)
+    lr: 1.5e-5
+    scheduler: "cosine"
+    warmup_epochs: 5
+    patience: 25
+    monitor_name: "stage3_composite"    # Composite: mae_T + physics penalty
+    monitor_target_fbg_chi2: 2.0        # Target fbg_chi2 ≤ 2
+    monitor_fbg_penalty: 0.05           # Penalty per unit above target
+    adaptive_lr:
+      enable: true
+      max_lr: 5.0e-5
+      min_lr: 1.0e-6
+      shrink_patience: 5
+      shrink_factor: 0.6
+      grow_patience: 3
+      grow_factor: 1.2
+      cooldown: 3
+      min_delta: 0.0003          # Fixed from 0.003: match actual loss improvement scale
+    freeze_none: true
+    teacher_forcing:
+      use_gt_epsilon_for_fbg: false
+      use_gt_T_for_fbg: false
+    teacher_forcing_schedule:
+      enable: true
+      warmup_epochs: 5
+      ramp_epochs: 8
+      warmup_use_gt_epsilon_for_fbg: true
+      warmup_use_gt_T_for_fbg: true
+    temperature_focus_schedule:
+      enable: true
+      start_epoch: 1
+      ramp_epochs: 20                    # Reach peak faster (was 25)
+      data_T_mul_start: 2.5             # Stronger start to keep T gradients dominant
+      data_T_mul_end: 4.0               # Higher ceiling for T priority
+    loss_overrides:
+      data_T: 1.0
+      data_eps: 0.5                      # Raised from 0.3: strain accuracy matters for FBG
+      fbg: 0.01                          # fbg_chi2 already 0.77 (target <2); light constraint
+      pde: 0.01                          # PDE Huber~0.63; light constraint sufficient
+      energy: 5.0e-6                     # energy Huber~582; 5e-6*582=0.003 keeps energy_weighted < 1% of data
+      rate: 0.02                         # Strain-rate regularization
+      yield_strain: 0.08                 # Mechanical limit enforcement
+      soc_feasibility: 0.02              # SOC feasibility
+      smooth: 0.005
+      tikhonov: 1.0e-5
+      bias_reg: 5.0e-5
+    physics_ramp:
+      enable: true
+      warmup_epochs: 10                  # More pure-data epochs before physics kicks in
+      ramp_epochs: 35                    # Slower ramp to avoid destabilizing data fit
+      start_scale: 0.02                  # Very low start; energy Huber~582 needs gentle entry
+      end_scale: 0.8                     # No need to ramp to full; 80% sufficient
+  batch_size: 32           # Stable for physics loss; MPS throughput balanced at B=32
+  num_workers: 0           # 0 required for MPS (multiprocessing conflicts with Metal)
+  gradient_clip: 1.0
+  weight_decay: 1.0e-5
+  ema:
+    enable: true
+    decay: 0.999
+    validate_with_ema: true
+    save_ema_checkpoint: true
+  hard_sampling:
+    enable: true
+    power: 1.05
+    mix_uniform: 0.85
+    min_weight: 1.0e-6
+    max_ratio: 2.5
+  virtual_epoch:
+    enabled: true
+    steps_per_epoch: 150         # 60文件更多数据，每epoch更多步保证覆盖
+    # 60文件 (~1546真实批次) × 0.8 × 45 base = ~370虚拟epoch × 2.5min ≈ 5-6小时
+    step_budget_multiplier: 0.8  # 比mini(0.5)更充分训练，目标 RMSE_T 0.7–1.0K
+  # Limit train-validation batches per epoch (MPS sync bottleneck). Full val set used. Set to 0 for unlimited.
+  max_validation_batches: 200
+
+# --- Data Generation ---
+data:
+  source: "npz"        # "npz" = load pre-generated cache (~1s); "synthetic" = regenerate (~10min)
+  npz_path: "data/trained_data-20260407-224008"  # 完整60文件数据集，Stage 3 fine-tune用
+  archive:
+    save_before_training: true
+    cleanup_on_failure: true
+    root_dir: "./data"
+    prefix: "trained_data"
+  temperature_representation: "deltaT"   # "deltaT" = T is ΔT (relative to ambient); "absoluteT" = T is absolute K (we subtract T_ambient for physics)
+  driving_cycle: "UDDS"        # "UDDS", "WLTP", "highway_overtake", "emergency_braking"
+  num_cycles: 60
+  time_step: 0.01              # 10 ms resolution (DFN-class high-fidelity)
+  train_split: 0.7
+  val_split: 0.15
+  test_split: 0.15
+  noise_level: 0.01            # Relative noise on synthetic signals
+  spatial_points: 50           # Through-thickness discretization
+  interrogator:
+    # Future direct interrogator input (kept ready; no effect while source="synthetic")
+    path: "./data/interrogator"
+    format: "auto"             # auto|npz|csv|pt
+    require_targets: true      # true for supervised fine-tuning
+    default_cycle_name: "interrogator"
+    columns:
+      time: "time"
+      delta_lambda: "delta_lambda"
+      current: "current"
+      Q: "Q"
+      T_true: "T_true"
+      epsilon_true: "epsilon_true"
+      soc: "soc"
+    scales:
+      # Example: if interrogator exports pm, set delta_lambda: 1.0e-12
+      delta_lambda: 1.0
+
+# --- Evaluation ---
+evaluation:
+  metrics: ["rmse_T", "rmse_epsilon", "cross_talk_error", "inference_latency_ms"]
+  scenarios:
+    - "UDDS_standard"
+    - "highway_overtake_0_100"
+    - "emergency_braking"
+    - "repeated_acceleration_100km"
+
+# --- Hardware ---
+device: "auto"   # "auto" = cuda if available else mps else cpu; or set "mps" / "cuda" / "cpu"
+seed: 42
+checkpoint_dir: "./checkpoints"
+log_dir: "./logs"

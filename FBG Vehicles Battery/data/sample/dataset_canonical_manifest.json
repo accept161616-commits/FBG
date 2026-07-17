@@ -1,0 +1,6657 @@
+{
+  "meta": {
+    "name": "DynOptic-RWKV7 Canonical Training Dataset",
+    "version": "20260407-224008",
+    "description": "Source dataset used for H800 Stage-3 Q-FiLM training (47 epochs)",
+    "created": "2026-04-07",
+    "format": "NumPy compressed binary (.npz) \u2014 NOT JSON (binary is 5x more compact)",
+    "relative_path": "Optical Energy/data/trained_data-20260407-224008/",
+    "total_files": 60,
+    "total_timesteps": 4813500,
+    "total_size_bytes": 308340560,
+    "total_size_mb": 308.3,
+    "sampling_rate_hz": 100,
+    "duration_sensor_hours": 13.37,
+    "sliding_windows_128_32": 150225,
+    "channels": [
+      "delta_lambda",
+      "T_true",
+      "epsilon_true",
+      "Q",
+      "current",
+      "soc",
+      "voltage",
+      "Q_ohm",
+      "Q_rxn",
+      "Q_rev",
+      "epsilon_lithiation",
+      "c_s_surface",
+      "c_s_average",
+      "overpotential"
+    ],
+    "scenarios": {
+      "UDDS": {
+        "files": 15,
+        "desc": "Urban Dynamometer Driving Schedule"
+      },
+      "WLTP": {
+        "files": 15,
+        "desc": "Worldwide Harmonized Light-duty Test"
+      },
+      "highway": {
+        "files": 15,
+        "desc": "Highway driving / overtake"
+      },
+      "other": {
+        "files": 15,
+        "desc": "Emergency braking / mixed"
+      }
+    },
+    "split": {
+      "train": "~80%  (loader shuffles and splits internally)",
+      "val": "~20%"
+    }
+  },
+  "files": [
+    {
+      "filename": "0000_UDDS_rep0.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep0",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_bytes": 8766158,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 22.88518333,
+          "mean": 15.06926918,
+          "std": 6.24287224
+        },
+        "epsilon_true": {
+          "min": -1.304e-05,
+          "max": 0.00035346,
+          "mean": 0.00020883,
+          "std": 8.072e-05
+        },
+        "Q": {
+          "min": -1022.29827881,
+          "max": 379052.25,
+          "mean": 70300.359375,
+          "std": 74652.3046875
+        },
+        "current": {
+          "min": -50.0,
+          "max": 83.9458313,
+          "mean": 1.14651692,
+          "std": 31.93010521
+        },
+        "soc": {
+          "min": 0.4492684,
+          "max": 0.46369818,
+          "mean": 0.45683962,
+          "std": 0.00314447
+        },
+        "voltage": {
+          "min": 1.96993768,
+          "max": 4.0781579,
+          "mean": 2.89432979,
+          "std": 0.4490132
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 83.71518707,
+          "mean": 14.14667702,
+          "std": 15.10145473
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.12174516,
+          "mean": 0.01965939,
+          "std": 0.02073272
+        },
+        "Q_rev": {
+          "min": -8.02680492,
+          "max": 4.81198549,
+          "mean": -0.10626529,
+          "std": 2.99878621
+        },
+        "epsilon_lithiation": {
+          "min": -1.667e-05,
+          "max": 0.00014069,
+          "mean": 5.813e-05,
+          "std": 3.429e-05
+        },
+        "c_s_surface": {
+          "min": 23854.52539062,
+          "max": 24079.58203125,
+          "mean": 23976.10351562,
+          "std": 48.76406479
+        },
+        "c_s_average": {
+          "min": 23943.484375,
+          "max": 24078.4765625,
+          "mean": 24007.65820312,
+          "std": 29.41467476
+        },
+        "overpotential": {
+          "min": -0.00117073,
+          "max": 0.00152243,
+          "mean": 2.392e-05,
+          "std": 0.00061906
+        }
+      }
+    },
+    {
+      "filename": "0001_UDDS_rep1.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep1",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_bytes": 8766158,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 23.12780952,
+          "mean": 15.06687546,
+          "std": 6.42179441
+        },
+        "epsilon_true": {
+          "min": -7.491e-05,
+          "max": 0.0003094,
+          "mean": 0.0001524,
+          "std": 9.523e-05
+        },
+        "Q": {
+          "min": -1023.7635498,
+          "max": 439561.875,
+          "mean": 71294.3828125,
+          "std": 76530.1015625
+        },
+        "current": {
+          "min": -50.0,
+          "max": 89.16091919,
+          "mean": 0.11232925,
+          "std": 32.15550995
+        },
+        "soc": {
+          "min": 0.7356801,
+          "max": 0.75233573,
+          "mean": 0.74331671,
+          "std": 0.00377019
+        },
+        "voltage": {
+          "min": 1.82554579,
+          "max": 4.08559275,
+          "mean": 2.81357121,
+          "std": 0.44980097
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 96.25670624,
+          "mean": 14.24804878,
+          "std": 15.61344814
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.15928254,
+          "mean": 0.02264658,
+          "std": 0.02466672
+        },
+        "Q_rev": {
+          "min": -8.50402355,
+          "max": 4.81507969,
+          "mean": -0.01182002,
+          "std": 3.02216458
+        },
+        "epsilon_lithiation": {
+          "min": -9.659e-05,
+          "max": 8.504e-05,
+          "mean": 1.74e-06,
+          "std": 4.11e-05
+        },
+        "c_s_surface": {
+          "min": 38350.0390625,
+          "max": 38605.33203125,
+          "mean": 38487.515625,
+          "std": 53.59902573
+        },
+        "c_s_average": {
+          "min": 38456.484375,
+          "max": 38612.3046875,
+          "mean": 38540.83984375,
+          "std": 35.25814438
+        },
+        "overpotential": {
+          "min": -0.00142086,
+          "max": 0.00187057,
+          "mean": 6.2e-07,
+          "std": 0.00070905
+        }
+      }
+    },
+    {
+      "filename": "0002_UDDS_rep2.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep2",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_bytes": 8766158,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 23.00113869,
+          "mean": 15.30506611,
+          "std": 6.17226791
+        },
+        "epsilon_true": {
+          "min": -3.718e-05,
+          "max": 0.00036738,
+          "mean": 0.00019104,
+          "std": 0.00010109
+        },
+        "Q": {
+          "min": -1022.60791016,
+          "max": 356121.5,
+          "mean": 70677.984375,
+          "std": 76721.4453125
+        },
+        "current": {
+          "min": -50.0,
+          "max": 73.70080566,
+          "mean": 1.34283984,
+          "std": 32.08397675
+        },
+        "soc": {
+          "min": 0.45846123,
+          "max": 0.47781804,
+          "mean": 0.46770406,
+          "std": 0.00440766
+        },
+        "voltage": {
+          "min": 1.94422221,
+          "max": 4.032794,
+          "mean": 2.89008164,
+          "std": 0.44981018
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 77.18816376,
+          "mean": 14.24365044,
+          "std": 15.77023602
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.10479916,
+          "mean": 0.01979057,
+          "std": 0.02168923
+        },
+        "Q_rev": {
+          "min": -6.99932241,
+          "max": 4.79470158,
+          "mean": -0.12784404,
+          "std": 3.01429725
+        },
+        "epsilon_lithiation": {
+          "min": -7.23e-05,
+          "max": 0.00013872,
+          "mean": 3.799e-05,
+          "std": 4.803e-05
+        },
+        "c_s_surface": {
+          "min": 24280.6484375,
+          "max": 24547.58203125,
+          "mean": 24425.3359375,
+          "std": 57.51636887
+        },
+        "c_s_average": {
+          "min": 24363.0390625,
+          "max": 24544.06835938,
+          "mean": 24457.65625,
+          "std": 41.20700455
+        },
+        "overpotential": {
+          "min": -0.00118216,
+          "max": 0.0015132,
+          "mean": 2.364e-05,
+          "std": 0.00062
+        }
+      }
+    },
+    {
+      "filename": "0003_UDDS_rep3.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep3",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_bytes": 8766158,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 23.45223999,
+          "mean": 14.85637379,
+          "std": 6.6188159
+        },
+        "epsilon_true": {
+          "min": -5.12e-05,
+          "max": 0.0003202,
+          "mean": 0.00016929,
+          "std": 8.384e-05
+        },
+        "Q": {
+          "min": -1037.92736816,
+          "max": 420929.0625,
+          "mean": 71158.6015625,
+          "std": 75527.0234375
+        },
+        "current": {
+          "min": -50.0,
+          "max": 84.01379395,
+          "mean": 0.02841656,
+          "std": 32.10071564
+        },
+        "soc": {
+          "min": 0.79956359,
+          "max": 0.81374961,
+          "mean": 0.80602747,
+          "std": 0.00319298
+        },
+        "voltage": {
+          "min": 1.80429804,
+          "max": 4.12063789,
+          "mean": 2.80779719,
+          "std": 0.44960672
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 90.22128296,
+          "mean": 14.20804214,
+          "std": 15.48534393
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.16212642,
+          "mean": 0.02504917,
+          "std": 0.02716137
+        },
+        "Q_rev": {
+          "min": -7.9672122,
+          "max": 4.82036734,
+          "mean": -0.00136962,
+          "std": 3.01706839
+        },
+        "epsilon_lithiation": {
+          "min": -6.348e-05,
+          "max": 9.121e-05,
+          "mean": 2.073e-05,
+          "std": 3.482e-05
+        },
+        "c_s_surface": {
+          "min": 41734.48046875,
+          "max": 41940.9765625,
+          "mean": 41840.51953125,
+          "std": 49.81119537
+        },
+        "c_s_average": {
+          "min": 41826.03125,
+          "max": 41958.7421875,
+          "mean": 41898.27734375,
+          "std": 29.87197304
+        },
+        "overpotential": {
+          "min": -0.00159281,
+          "max": 0.0021171,
+          "mean": 3.19e-06,
+          "std": 0.00078585
+        }
+      }
+    },
+    {
+      "filename": "0004_UDDS_rep4.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep4",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_bytes": 8766158,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 22.85647774,
+          "mean": 14.72142124,
+          "std": 6.48428869
+        },
+        "epsilon_true": {
+          "min": -2.91e-06,
+          "max": 0.00028677,
+          "mean": 0.00016283,
+          "std": 6.696e-05
+        },
+        "Q": {
+          "min": -1004.56970215,
+          "max": 483886.875,
+          "mean": 70020.03125,
+          "std": 77623.6796875
+        },
+        "current": {
+          "min": -50.0,
+          "max": 78.39533997,
+          "mean": 0.2810072,
+          "std": 31.79056549
+        },
+        "soc": {
+          "min": 0.46492609,
+          "max": 0.47847283,
+          "mean": 0.4716104,
+          "std": 0.0030024
+        },
+        "voltage": {
+          "min": 1.94211388,
+          "max": 4.292418,
+          "mean": 2.87803555,
+          "std": 0.44729307
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 103.17985535,
+          "mean": 14.01003647,
+          "std": 15.70278168
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.1305968,
+          "mean": 0.0194423,
+          "std": 0.02151229
+        },
+        "Q_rev": {
+          "min": -7.48424387,
+          "max": 4.8052702,
+          "mean": -0.02547368,
+          "std": 2.9856317
+        },
+        "epsilon_lithiation": {
+          "min": -5.919e-05,
+          "max": 8.859e-05,
+          "mean": 1.562e-05,
+          "std": 3.275e-05
+        },
+        "c_s_surface": {
+          "min": 24387.4296875,
+          "max": 24640.23828125,
+          "mean": 24500.92382812,
+          "std": 48.52400208
+        },
+        "c_s_average": {
+          "min": 24470.2890625,
+          "max": 24597.07226562,
+          "mean": 24534.46875,
+          "std": 28.09387779
+        },
+        "overpotential": {
+          "min": -0.00119299,
+          "max": 0.001794,
+          "mean": 6.74e-06,
+          "std": 0.00061575
+        }
+      }
+    },
+    {
+      "filename": "0005_UDDS_rep5.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep5",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_bytes": 8766158,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 23.15361595,
+          "mean": 15.4825201,
+          "std": 6.29836321
+        },
+        "epsilon_true": {
+          "min": -2.083e-05,
+          "max": 0.00032519,
+          "mean": 0.00018324,
+          "std": 7.657e-05
+        },
+        "Q": {
+          "min": -1029.72961426,
+          "max": 566381.875,
+          "mean": 71348.8125,
+          "std": 78861.8515625
+        },
+        "current": {
+          "min": -50.0,
+          "max": 88.73651886,
+          "mean": 0.38986355,
+          "std": 32.19524765
+        },
+        "soc": {
+          "min": 0.44994384,
+          "max": 0.46270105,
+          "mean": 0.45705256,
+          "std": 0.00306934
+        },
+        "voltage": {
+          "min": 1.93916368,
+          "max": 4.2451663,
+          "mean": 2.88357186,
+          "std": 0.45027676
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 121.31378174,
+          "mean": 14.28513336,
+          "std": 15.91705513
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.16409302,
+          "mean": 0.01989221,
+          "std": 0.02181535
+        },
+        "Q_rev": {
+          "min": -8.2024765,
+          "max": 4.81274033,
+          "mean": -0.03526334,
+          "std": 3.02588153
+        },
+        "epsilon_lithiation": {
+          "min": -3.326e-05,
+          "max": 0.00010592,
+          "mean": 2.841e-05,
+          "std": 3.347e-05
+        },
+        "c_s_surface": {
+          "min": 23722.39648438,
+          "max": 23929.16796875,
+          "mean": 23819.38867188,
+          "std": 48.76544189
+        },
+        "c_s_average": {
+          "min": 23798.828125,
+          "max": 23918.22265625,
+          "mean": 23851.734375,
+          "std": 28.71705818
+        },
+        "overpotential": {
+          "min": -0.00118881,
+          "max": 0.00184934,
+          "mean": 9.17e-06,
+          "std": 0.000622
+        }
+      }
+    },
+    {
+      "filename": "0006_UDDS_rep6.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep6",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_bytes": 8766158,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 23.11072731,
+          "mean": 15.34059715,
+          "std": 6.11081123
+        },
+        "epsilon_true": {
+          "min": -1.5e-06,
+          "max": 0.00038243,
+          "mean": 0.00022821,
+          "std": 8.95e-05
+        },
+        "Q": {
+          "min": -1024.77453613,
+          "max": 564640.8125,
+          "mean": 71274.3359375,
+          "std": 81545.015625
+        },
+        "current": {
+          "min": -50.0,
+          "max": 78.37110138,
+          "mean": 1.7760452,
+          "std": 32.24800873
+        },
+        "soc": {
+          "min": 0.46596432,
+          "max": 0.48211786,
+          "mean": 0.47469485,
+          "std": 0.00371291
+        },
+        "voltage": {
+          "min": 1.95249093,
+          "max": 4.40184402,
+          "mean": 2.89775825,
+          "std": 0.4518289
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 119.80731964,
+          "mean": 14.4010067,
+          "std": 16.71221733
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.15144661,
+          "mean": 0.019991,
+          "std": 0.02273628
+        },
+        "Q_rev": {
+          "min": -7.51900816,
+          "max": 4.80940533,
+          "mean": -0.16613208,
+          "std": 3.03013563
+        },
+        "epsilon_lithiation": {
+          "min": -6.2e-06,
+          "max": 0.00017001,
+          "mean": 7.481e-05,
+          "std": 4.047e-05
+        },
+        "c_s_surface": {
+          "min": 24867.47851562,
+          "max": 25124.30273438,
+          "mean": 24994.62890625,
+          "std": 52.42609024
+        },
+        "c_s_average": {
+          "min": 24957.375,
+          "max": 25108.54492188,
+          "mean": 25026.8671875,
+          "std": 34.71833801
+        },
+        "overpotential": {
+          "min": -0.00118029,
+          "max": 0.00193267,
+          "mean": 3.521e-05,
+          "std": 0.00062223
+        }
+      }
+    },
+    {
+      "filename": "0007_UDDS_rep7.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep7",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_bytes": 8766158,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 22.79659271,
+          "mean": 14.71054745,
+          "std": 6.316154
+        },
+        "epsilon_true": {
+          "min": -9.12e-06,
+          "max": 0.00030176,
+          "mean": 0.00017161,
+          "std": 7.065e-05
+        },
+        "Q": {
+          "min": -1003.15350342,
+          "max": 408784.84375,
+          "mean": 69866.6171875,
+          "std": 76222.1015625
+        },
+        "current": {
+          "min": -50.0,
+          "max": 78.21920013,
+          "mean": 0.54706639,
+          "std": 31.74202156
+        },
+        "soc": {
+          "min": 0.82058734,
+          "max": 0.83303934,
+          "mean": 0.82672352,
+          "std": 0.00298377
+        },
+        "voltage": {
+          "min": 1.91039872,
+          "max": 4.11735535,
+          "mean": 2.8128953,
+          "std": 0.44758698
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 87.60031128,
+          "mean": 13.99826527,
+          "std": 15.3863163
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.14712702,
+          "mean": 0.02577421,
+          "std": 0.02806003
+        },
+        "Q_rev": {
+          "min": -7.42305088,
+          "max": 4.80266237,
+          "mean": -0.05071712,
+          "std": 2.98019147
+        },
+        "epsilon_lithiation": {
+          "min": -4.437e-05,
+          "max": 9.141e-05,
+          "mean": 2.45e-05,
+          "std": 3.254e-05
+        },
+        "c_s_surface": {
+          "min": 42830.94921875,
+          "max": 43057.97265625,
+          "mean": 42933.51953125,
+          "std": 48.28567886
+        },
+        "c_s_average": {
+          "min": 42933.18359375,
+          "max": 43049.671875,
+          "mean": 42992.26953125,
+          "std": 27.91926575
+        },
+        "overpotential": {
+          "min": -0.00152486,
+          "max": 0.00220196,
+          "mean": 1.632e-05,
+          "std": 0.00081725
+        }
+      }
+    },
+    {
+      "filename": "0008_UDDS_rep8.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep8",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_bytes": 8766158,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 22.77323532,
+          "mean": 14.97364044,
+          "std": 6.18816137
+        },
+        "epsilon_true": {
+          "min": -1.323e-05,
+          "max": 0.00029619,
+          "mean": 0.00016781,
+          "std": 6.804e-05
+        },
+        "Q": {
+          "min": -1004.62811279,
+          "max": 656352.5,
+          "mean": 70444.859375,
+          "std": 77372.9609375
+        },
+        "current": {
+          "min": -50.0,
+          "max": 85.05693817,
+          "mean": 0.33500215,
+          "std": 31.888937
+        },
+        "soc": {
+          "min": 0.5202049,
+          "max": 0.53300017,
+          "mean": 0.52620822,
+          "std": 0.00296672
+        },
+        "voltage": {
+          "min": 1.95086646,
+          "max": 4.49297237,
+          "mean": 2.86501598,
+          "std": 0.44861022
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 138.7408905,
+          "mean": 14.10018444,
+          "std": 15.67237568
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.17641227,
+          "mean": 0.01957118,
+          "std": 0.02127632
+        },
+        "Q_rev": {
+          "min": -7.64798927,
+          "max": 4.80214787,
+          "mean": -0.03078615,
+          "std": 2.99460506
+        },
+        "epsilon_lithiation": {
+          "min": -5.598e-05,
+          "max": 8.358e-05,
+          "mean": 1.808e-05,
+          "std": 3.236e-05
+        },
+        "c_s_surface": {
+          "min": 27236.02929688,
+          "max": 27454.88476562,
+          "mean": 27340.99023438,
+          "std": 48.15596008
+        },
+        "c_s_average": {
+          "min": 27314.91992188,
+          "max": 27434.64648438,
+          "mean": 27378.453125,
+          "std": 27.76036072
+        },
+        "overpotential": {
+          "min": -0.00117187,
+          "max": 0.00207427,
+          "mean": 7.46e-06,
+          "std": 0.00061778
+        }
+      }
+    },
+    {
+      "filename": "0009_UDDS_rep9.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep9",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_bytes": 8766158,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 23.06890106,
+          "mean": 14.99377918,
+          "std": 6.60135937
+        },
+        "epsilon_true": {
+          "min": -1.201e-05,
+          "max": 0.00033626,
+          "mean": 0.00019614,
+          "std": 7.949e-05
+        },
+        "Q": {
+          "min": -1020.74359131,
+          "max": 482346.125,
+          "mean": 70933.546875,
+          "std": 78392.0625
+        },
+        "current": {
+          "min": -50.0,
+          "max": 87.26290894,
+          "mean": 0.6379475,
+          "std": 32.10438919
+        },
+        "soc": {
+          "min": 0.54785854,
+          "max": 0.55971545,
+          "mean": 0.5538556,
+          "std": 0.00301993
+        },
+        "voltage": {
+          "min": 1.85054803,
+          "max": 4.25865459,
+          "mean": 2.86454296,
+          "std": 0.44967392
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 102.92962646,
+          "mean": 14.22456169,
+          "std": 15.96693993
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.13251938,
+          "mean": 0.01987579,
+          "std": 0.02209097
+        },
+        "Q_rev": {
+          "min": -8.33982468,
+          "max": 4.81306267,
+          "mean": -0.05772717,
+          "std": 3.01718712
+        },
+        "epsilon_lithiation": {
+          "min": -1.774e-05,
+          "max": 0.00011158,
+          "mean": 4.621e-05,
+          "std": 3.294e-05
+        },
+        "c_s_surface": {
+          "min": 28820.21679688,
+          "max": 29036.79492188,
+          "mean": 28930.625,
+          "std": 48.23891068
+        },
+        "c_s_average": {
+          "min": 28914.77539062,
+          "max": 29025.71679688,
+          "mean": 28969.6328125,
+          "std": 28.25431633
+        },
+        "overpotential": {
+          "min": -0.00126355,
+          "max": 0.00179604,
+          "mean": 1.521e-05,
+          "std": 0.0006232
+        }
+      }
+    },
+    {
+      "filename": "0010_UDDS_rep10.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep10",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_bytes": 8766162,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 22.48630905,
+          "mean": 14.60776615,
+          "std": 6.54164028
+        },
+        "epsilon_true": {
+          "min": -4.242e-05,
+          "max": 0.00041458,
+          "mean": 0.00020376,
+          "std": 0.00011221
+        },
+        "Q": {
+          "min": -1001.39385986,
+          "max": 471389.9375,
+          "mean": 69240.25,
+          "std": 75821.5546875
+        },
+        "current": {
+          "min": -50.0,
+          "max": 81.58255005,
+          "mean": 1.63951349,
+          "std": 31.6942482
+        },
+        "soc": {
+          "min": 0.39141166,
+          "max": 0.41571119,
+          "mean": 0.40430149,
+          "std": 0.00496436
+        },
+        "voltage": {
+          "min": 1.90538073,
+          "max": 4.13784981,
+          "mean": 2.91256356,
+          "std": 0.44654948
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 101.68689728,
+          "mean": 13.98312664,
+          "std": 15.40705872
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.13968359,
+          "mean": 0.01968752,
+          "std": 0.02149585
+        },
+        "Q_rev": {
+          "min": -7.636549,
+          "max": 4.80671692,
+          "mean": -0.15476479,
+          "std": 2.975703
+        },
+        "epsilon_lithiation": {
+          "min": -6.675e-05,
+          "max": 0.00019811,
+          "mean": 5.769e-05,
+          "std": 5.409e-05
+        },
+        "c_s_surface": {
+          "min": 21096.64453125,
+          "max": 21396.80273438,
+          "mean": 21254.45898438,
+          "std": 61.19666672
+        },
+        "c_s_average": {
+          "min": 21174.9765625,
+          "max": 21402.1953125,
+          "mean": 21281.72460938,
+          "std": 46.402565
+        },
+        "overpotential": {
+          "min": -0.00126028,
+          "max": 0.00171226,
+          "mean": 3.084e-05,
+          "std": 0.00062376
+        }
+      }
+    },
+    {
+      "filename": "0011_UDDS_rep11.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep11",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_bytes": 8766162,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 23.36597061,
+          "mean": 14.83882713,
+          "std": 6.59613323
+        },
+        "epsilon_true": {
+          "min": -2.74e-06,
+          "max": 0.0003239,
+          "mean": 0.0001871,
+          "std": 7.609e-05
+        },
+        "Q": {
+          "min": -1024.44287109,
+          "max": 463807.5,
+          "mean": 71285.1484375,
+          "std": 79568.6171875
+        },
+        "current": {
+          "min": -50.0,
+          "max": 78.36054993,
+          "mean": 0.5760861,
+          "std": 32.18737411
+        },
+        "soc": {
+          "min": 0.41329393,
+          "max": 0.42486635,
+          "mean": 0.4191497,
+          "std": 0.002957
+        },
+        "voltage": {
+          "min": 1.95501828,
+          "max": 4.27849531,
+          "mean": 2.89711428,
+          "std": 0.45060375
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 99.02639008,
+          "mean": 14.28924179,
+          "std": 16.23789787
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.12655333,
+          "mean": 0.02006611,
+          "std": 0.02249956
+        },
+        "Q_rev": {
+          "min": -7.485219,
+          "max": 4.81248093,
+          "mean": -0.05227887,
+          "std": 3.02516484
+        },
+        "epsilon_lithiation": {
+          "min": -2.365e-05,
+          "max": 0.00010256,
+          "mean": 3.871e-05,
+          "std": 3.225e-05
+        },
+        "c_s_surface": {
+          "min": 21806.68945312,
+          "max": 22032.72851562,
+          "mean": 21915.33984375,
+          "std": 48.11438751
+        },
+        "c_s_average": {
+          "min": 21891.30273438,
+          "max": 21999.57226562,
+          "mean": 21944.79882812,
+          "std": 27.66866493
+        },
+        "overpotential": {
+          "min": -0.00120603,
+          "max": 0.00177649,
+          "mean": 1.352e-05,
+          "std": 0.0006276
+        }
+      }
+    },
+    {
+      "filename": "0012_UDDS_rep12.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep12",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_bytes": 8766162,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 23.39465714,
+          "mean": 14.84896183,
+          "std": 6.23996782
+        },
+        "epsilon_true": {
+          "min": -6.739e-05,
+          "max": 0.00030739,
+          "mean": 0.00015863,
+          "std": 9.037e-05
+        },
+        "Q": {
+          "min": -1037.42431641,
+          "max": 494800.90625,
+          "mean": 71278.609375,
+          "std": 78035.3515625
+        },
+        "current": {
+          "min": -50.0,
+          "max": 86.61535645,
+          "mean": -0.13809541,
+          "std": 32.06861877
+        },
+        "soc": {
+          "min": 0.61689717,
+          "max": 0.63299441,
+          "mean": 0.6238299,
+          "std": 0.00359566
+        },
+        "voltage": {
+          "min": 1.85901999,
+          "max": 4.22702599,
+          "mean": 2.83483338,
+          "std": 0.45003876
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 105.70233917,
+          "mean": 14.22204304,
+          "std": 15.89396381
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.14046457,
+          "mean": 0.02036945,
+          "std": 0.02254885
+        },
+        "Q_rev": {
+          "min": -8.3035202,
+          "max": 4.81744242,
+          "mean": 0.01330839,
+          "std": 3.01251936
+        },
+        "epsilon_lithiation": {
+          "min": -8.977e-05,
+          "max": 8.575e-05,
+          "mean": 1.014e-05,
+          "std": 3.92e-05
+        },
+        "c_s_surface": {
+          "min": 32210.45507812,
+          "max": 32450.81835938,
+          "mean": 32349.40234375,
+          "std": 52.39365768
+        },
+        "c_s_average": {
+          "min": 32308.5625,
+          "max": 32459.1328125,
+          "mean": 32394.27734375,
+          "std": 33.6292305
+        },
+        "overpotential": {
+          "min": -0.00127209,
+          "max": 0.00184626,
+          "mean": -2.67e-06,
+          "std": 0.00063945
+        }
+      }
+    },
+    {
+      "filename": "0013_UDDS_rep13.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep13",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_bytes": 8766162,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 23.52446365,
+          "mean": 14.94912529,
+          "std": 6.42027855
+        },
+        "epsilon_true": {
+          "min": -7.813e-05,
+          "max": 0.00032569,
+          "mean": 0.00016483,
+          "std": 9.798e-05
+        },
+        "Q": {
+          "min": -1020.21582031,
+          "max": 443176.9375,
+          "mean": 71787.125,
+          "std": 75850.7734375
+        },
+        "current": {
+          "min": -50.0,
+          "max": 83.03087616,
+          "mean": 0.09541933,
+          "std": 32.27122116
+        },
+        "soc": {
+          "min": 0.20790488,
+          "max": 0.22626354,
+          "mean": 0.2154592,
+          "std": 0.0039284
+        },
+        "voltage": {
+          "min": 1.99353826,
+          "max": 4.30514622,
+          "mean": 2.98603582,
+          "std": 0.45131072
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 94.95999146,
+          "mean": 14.34245205,
+          "std": 15.52656651
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.14938734,
+          "mean": 0.02414434,
+          "std": 0.02599341
+        },
+        "Q_rev": {
+          "min": -7.88213205,
+          "max": 4.82148838,
+          "mean": -0.00917235,
+          "std": 3.03338242
+        },
+        "epsilon_lithiation": {
+          "min": -0.00010246,
+          "max": 9.769e-05,
+          "mean": 1.534e-05,
+          "std": 4.282e-05
+        },
+        "c_s_surface": {
+          "min": 11089.88085938,
+          "max": 11348.89160156,
+          "mean": 11239.51855469,
+          "std": 54.60754776
+        },
+        "c_s_average": {
+          "min": 11153.82617188,
+          "max": 11325.53320312,
+          "mean": 11254.88769531,
+          "std": 36.73432922
+        },
+        "overpotential": {
+          "min": -0.00151214,
+          "max": 0.00206392,
+          "mean": 6.3e-07,
+          "std": 0.00075345
+        }
+      }
+    },
+    {
+      "filename": "0014_UDDS_rep14.npz",
+      "cycle": "UDDS",
+      "run_id": "UDDS_rep14",
+      "n_timesteps": 136900,
+      "duration_s": 1368.99,
+      "size_bytes": 8766162,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 22.65929604,
+          "mean": 14.79297161,
+          "std": 6.44983721
+        },
+        "epsilon_true": {
+          "min": -6.151e-05,
+          "max": 0.00031156,
+          "mean": 0.00016364,
+          "std": 8.981e-05
+        },
+        "Q": {
+          "min": -1015.00549316,
+          "max": 393971.59375,
+          "mean": 69764.2890625,
+          "std": 73809.3515625
+        },
+        "current": {
+          "min": -50.0,
+          "max": 84.06273651,
+          "mean": 0.16504748,
+          "std": 31.71166992
+        },
+        "soc": {
+          "min": 0.64677864,
+          "max": 0.66315603,
+          "mean": 0.65379965,
+          "std": 0.00344895
+        },
+        "voltage": {
+          "min": 1.85737336,
+          "max": 3.87972212,
+          "mean": 2.83258533,
+          "std": 0.44636548
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 86.48965454,
+          "mean": 13.94795704,
+          "std": 14.99221706
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.12963758,
+          "mean": 0.02033572,
+          "std": 0.02176137
+        },
+        "Q_rev": {
+          "min": -8.02584553,
+          "max": 4.80744219,
+          "mean": -0.01543582,
+          "std": 2.97788763
+        },
+        "epsilon_lithiation": {
+          "min": -8.645e-05,
+          "max": 9.219e-05,
+          "mean": 1.571e-05,
+          "std": 3.76e-05
+        },
+        "c_s_surface": {
+          "min": 33770.2421875,
+          "max": 34030.41796875,
+          "mean": 33932.33203125,
+          "std": 51.21018219
+        },
+        "c_s_average": {
+          "min": 33891.41796875,
+          "max": 34044.671875,
+          "mean": 33979.0546875,
+          "std": 32.25943375
+        },
+        "overpotential": {
+          "min": -0.00129051,
+          "max": 0.00157038,
+          "mean": 3.32e-06,
+          "std": 0.00064558
+        }
+      }
+    },
+    {
+      "filename": "0015_WLTP_rep0.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep0",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_bytes": 11524558,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -1.677e-05,
+          "max": 17.68828583,
+          "mean": 5.88127661,
+          "std": 5.17050171
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00037105,
+          "mean": 0.00017296,
+          "std": 0.00011068
+        },
+        "Q": {
+          "min": -875.54547119,
+          "max": 296206.96875,
+          "mean": 35777.8984375,
+          "std": 49948.63671875
+        },
+        "current": {
+          "min": -59.25357437,
+          "max": 59.25357437,
+          "mean": 0.89159912,
+          "std": 21.4500103
+        },
+        "soc": {
+          "min": 0.6971727,
+          "max": 0.7202822,
+          "mean": 0.7093026,
+          "std": 0.00659297
+        },
+        "voltage": {
+          "min": 1.91378176,
+          "max": 3.62702847,
+          "mean": 2.84058547,
+          "std": 0.33901942
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 53.67854691,
+          "mean": 7.22225952,
+          "std": 9.78906059
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.08098104,
+          "mean": 0.01080717,
+          "std": 0.01495698
+        },
+        "Q_rev": {
+          "min": -5.56618786,
+          "max": 5.48262501,
+          "mean": -0.07748674,
+          "std": 1.98144591
+        },
+        "epsilon_lithiation": {
+          "min": -5.48e-06,
+          "max": 0.00024631,
+          "mean": 0.00011415,
+          "std": 7.18e-05
+        },
+        "c_s_surface": {
+          "min": 37235.06640625,
+          "max": 37509.98828125,
+          "mean": 37359.91796875,
+          "std": 70.75430298
+        },
+        "c_s_average": {
+          "min": 37306.59765625,
+          "max": 37522.60546875,
+          "mean": 37409.2265625,
+          "std": 61.59838486
+        },
+        "overpotential": {
+          "min": -0.00136683,
+          "max": 0.00125666,
+          "mean": 2.832e-05,
+          "std": 0.00050475
+        }
+      }
+    },
+    {
+      "filename": "0016_WLTP_rep1.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep1",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_bytes": 11524558,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -1.681e-05,
+          "max": 17.68722153,
+          "mean": 5.88088751,
+          "std": 5.17018032
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00037104,
+          "mean": 0.00017296,
+          "std": 0.00011068
+        },
+        "Q": {
+          "min": -875.5847168,
+          "max": 296190.96875,
+          "mean": 35775.6796875,
+          "std": 49945.80859375
+        },
+        "current": {
+          "min": -59.25357437,
+          "max": 59.25357437,
+          "mean": 0.89159912,
+          "std": 21.4500103
+        },
+        "soc": {
+          "min": 0.30978048,
+          "max": 0.33288994,
+          "mean": 0.32191035,
+          "std": 0.00659297
+        },
+        "voltage": {
+          "min": 2.01591825,
+          "max": 3.72730875,
+          "mean": 2.94075346,
+          "std": 0.33893609
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 53.67947006,
+          "mean": 7.22236538,
+          "std": 9.78924656
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.07686783,
+          "mean": 0.01025666,
+          "std": 0.01418875
+        },
+        "Q_rev": {
+          "min": -5.56617117,
+          "max": 5.48261309,
+          "mean": -0.07748687,
+          "std": 1.98144186
+        },
+        "epsilon_lithiation": {
+          "min": -5.48e-06,
+          "max": 0.00024631,
+          "mean": 0.00011415,
+          "std": 7.18e-05
+        },
+        "c_s_surface": {
+          "min": 17181.70507812,
+          "max": 17456.63085938,
+          "mean": 17306.56054688,
+          "std": 70.75457764
+        },
+        "c_s_average": {
+          "min": 17225.46484375,
+          "max": 17441.47265625,
+          "mean": 17328.09179688,
+          "std": 61.59838867
+        },
+        "overpotential": {
+          "min": -0.00129738,
+          "max": 0.00119186,
+          "mean": 2.651e-05,
+          "std": 0.00047908
+        }
+      }
+    },
+    {
+      "filename": "0017_WLTP_rep2.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep2",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_bytes": 11524558,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -1.684e-05,
+          "max": 17.68655777,
+          "mean": 5.88064098,
+          "std": 5.16998386
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00037104,
+          "mean": 0.00017296,
+          "std": 0.00011068
+        },
+        "Q": {
+          "min": -875.61450195,
+          "max": 296180.78125,
+          "mean": 35774.28515625,
+          "std": 49944.0390625
+        },
+        "current": {
+          "min": -59.25357437,
+          "max": 59.25357437,
+          "mean": 0.89159912,
+          "std": 21.4500103
+        },
+        "soc": {
+          "min": 0.58198118,
+          "max": 0.60509068,
+          "mean": 0.59411108,
+          "std": 0.00659297
+        },
+        "voltage": {
+          "min": 1.93790448,
+          "max": 3.65068173,
+          "mean": 2.86426568,
+          "std": 0.3389731
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 53.68004227,
+          "mean": 7.22243357,
+          "std": 9.78936195
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.07427032,
+          "mean": 0.00991093,
+          "std": 0.01371452
+        },
+        "Q_rev": {
+          "min": -5.56616116,
+          "max": 5.48260546,
+          "mean": -0.07748695,
+          "std": 1.98143935
+        },
+        "epsilon_lithiation": {
+          "min": -5.48e-06,
+          "max": 0.00024631,
+          "mean": 0.00011415,
+          "std": 7.18e-05
+        },
+        "c_s_surface": {
+          "min": 31272.17773438,
+          "max": 31547.1015625,
+          "mean": 31397.02929688,
+          "std": 70.75474548
+        },
+        "c_s_average": {
+          "min": 31335.45117188,
+          "max": 31551.45898438,
+          "mean": 31438.08007812,
+          "std": 61.59838486
+        },
+        "overpotential": {
+          "min": -0.00125356,
+          "max": 0.00115219,
+          "mean": 2.584e-05,
+          "std": 0.00046291
+        }
+      }
+    },
+    {
+      "filename": "0018_WLTP_rep3.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep3",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_bytes": 11524558,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -1.675e-05,
+          "max": 17.6890564,
+          "mean": 5.8815589,
+          "std": 5.1707325
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00037106,
+          "mean": 0.00017297,
+          "std": 0.00011068
+        },
+        "Q": {
+          "min": -875.51464844,
+          "max": 296218.625,
+          "mean": 35779.51171875,
+          "std": 49950.6796875
+        },
+        "current": {
+          "min": -59.25357437,
+          "max": 59.25357437,
+          "mean": 0.89159912,
+          "std": 21.4500103
+        },
+        "soc": {
+          "min": 0.72679156,
+          "max": 0.74990106,
+          "mean": 0.73892152,
+          "std": 0.00659297
+        },
+        "voltage": {
+          "min": 1.90861034,
+          "max": 3.62206197,
+          "mean": 2.83560467,
+          "std": 0.33903992
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 53.67788315,
+          "mean": 7.22218275,
+          "std": 9.78892612
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.08397038,
+          "mean": 0.01120641,
+          "std": 0.01551037
+        },
+        "Q_rev": {
+          "min": -5.56619978,
+          "max": 5.48263359,
+          "mean": -0.07748666,
+          "std": 1.98144889
+        },
+        "epsilon_lithiation": {
+          "min": -5.48e-06,
+          "max": 0.00024631,
+          "mean": 0.00011415,
+          "std": 7.18e-05
+        },
+        "c_s_surface": {
+          "min": 38768.28515625,
+          "max": 39043.20703125,
+          "mean": 38893.140625,
+          "std": 70.75411987
+        },
+        "c_s_average": {
+          "min": 38841.94140625,
+          "max": 39057.94921875,
+          "mean": 38944.5703125,
+          "std": 61.59838486
+        },
+        "overpotential": {
+          "min": -0.00141729,
+          "max": 0.00130318,
+          "mean": 2.942e-05,
+          "std": 0.00052339
+        }
+      }
+    },
+    {
+      "filename": "0019_WLTP_rep4.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep4",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_bytes": 11524558,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -1.671e-05,
+          "max": 17.69001961,
+          "mean": 5.88191271,
+          "std": 5.17102098
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00037107,
+          "mean": 0.00017297,
+          "std": 0.00011069
+        },
+        "Q": {
+          "min": -875.47619629,
+          "max": 296233.21875,
+          "mean": 35781.52734375,
+          "std": 49953.23828125
+        },
+        "current": {
+          "min": -59.25357437,
+          "max": 59.25357437,
+          "mean": 0.89159912,
+          "std": 21.4500103
+        },
+        "soc": {
+          "min": 0.75602704,
+          "max": 0.77913654,
+          "mean": 0.76815695,
+          "std": 0.00659297
+        },
+        "voltage": {
+          "min": 1.90410256,
+          "max": 3.61779547,
+          "mean": 2.83131742,
+          "std": 0.33906496
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 53.67704773,
+          "mean": 7.22208595,
+          "std": 9.78875828
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.08770907,
+          "mean": 0.01170575,
+          "std": 0.01620257
+        },
+        "Q_rev": {
+          "min": -5.56621456,
+          "max": 5.48264456,
+          "mean": -0.07748652,
+          "std": 1.98145258
+        },
+        "epsilon_lithiation": {
+          "min": -5.48e-06,
+          "max": 0.00024631,
+          "mean": 0.00011415,
+          "std": 7.18e-05
+        },
+        "c_s_surface": {
+          "min": 40281.66015625,
+          "max": 40556.58203125,
+          "mean": 40406.515625,
+          "std": 70.7538681
+        },
+        "c_s_average": {
+          "min": 40357.4140625,
+          "max": 40573.421875,
+          "mean": 40460.04296875,
+          "std": 61.59838486
+        },
+        "overpotential": {
+          "min": -0.0014804,
+          "max": 0.00136138,
+          "mean": 3.08e-05,
+          "std": 0.00054671
+        }
+      }
+    },
+    {
+      "filename": "0020_WLTP_rep5.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep5",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_bytes": 11524558,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -1.685e-05,
+          "max": 17.68614388,
+          "mean": 5.88048887,
+          "std": 5.16985989
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00037103,
+          "mean": 0.00017296,
+          "std": 0.00011068
+        },
+        "Q": {
+          "min": -875.63067627,
+          "max": 296174.53125,
+          "mean": 35773.41796875,
+          "std": 49942.9375
+        },
+        "current": {
+          "min": -59.25357437,
+          "max": 59.25357437,
+          "mean": 0.89159912,
+          "std": 21.4500103
+        },
+        "soc": {
+          "min": 0.50295562,
+          "max": 0.52606511,
+          "mean": 0.51508552,
+          "std": 0.00659297
+        },
+        "voltage": {
+          "min": 1.95644867,
+          "max": 3.66908669,
+          "mean": 2.88267612,
+          "std": 0.33896112
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 53.68040085,
+          "mean": 7.22247505,
+          "std": 9.78943443
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.07266482,
+          "mean": 0.0096964,
+          "std": 0.01341658
+        },
+        "Q_rev": {
+          "min": -5.56615448,
+          "max": 5.48260069,
+          "mean": -0.077487,
+          "std": 1.98143768
+        },
+        "epsilon_lithiation": {
+          "min": -5.48e-06,
+          "max": 0.00024631,
+          "mean": 0.00011415,
+          "std": 7.18e-05
+        },
+        "c_s_surface": {
+          "min": 27181.41992188,
+          "max": 27456.34375,
+          "mean": 27306.2734375,
+          "std": 70.75484467
+        },
+        "c_s_average": {
+          "min": 27239.02734375,
+          "max": 27455.03515625,
+          "mean": 27341.65625,
+          "std": 61.59838486
+        },
+        "overpotential": {
+          "min": -0.00122645,
+          "max": 0.00112712,
+          "mean": 2.522e-05,
+          "std": 0.00045289
+        }
+      }
+    },
+    {
+      "filename": "0021_WLTP_rep6.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep6",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_bytes": 11524558,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -1.685e-05,
+          "max": 17.68616676,
+          "mean": 5.88049746,
+          "std": 5.16986656
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00037103,
+          "mean": 0.00017296,
+          "std": 0.00011068
+        },
+        "Q": {
+          "min": -875.62982178,
+          "max": 296174.875,
+          "mean": 35773.4609375,
+          "std": 49942.99609375
+        },
+        "current": {
+          "min": -59.25357437,
+          "max": 59.25357437,
+          "mean": 0.89159912,
+          "std": 21.4500103
+        },
+        "soc": {
+          "min": 0.51206589,
+          "max": 0.53517532,
+          "mean": 0.52419573,
+          "std": 0.00659297
+        },
+        "voltage": {
+          "min": 1.95425248,
+          "max": 3.6669054,
+          "mean": 2.88049483,
+          "std": 0.33896205
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 53.68038177,
+          "mean": 7.22247171,
+          "std": 9.78943062
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.07275128,
+          "mean": 0.00970797,
+          "std": 0.0134327
+        },
+        "Q_rev": {
+          "min": -5.56615496,
+          "max": 5.48260117,
+          "mean": -0.07748698,
+          "std": 1.9814378
+        },
+        "epsilon_lithiation": {
+          "min": -5.48e-06,
+          "max": 0.00024631,
+          "mean": 0.00011415,
+          "std": 7.18e-05
+        },
+        "c_s_surface": {
+          "min": 27653.00976562,
+          "max": 27927.93554688,
+          "mean": 27777.86328125,
+          "std": 70.75484467
+        },
+        "c_s_average": {
+          "min": 27711.27148438,
+          "max": 27927.27929688,
+          "mean": 27813.8984375,
+          "std": 61.59838867
+        },
+        "overpotential": {
+          "min": -0.00122791,
+          "max": 0.00112848,
+          "mean": 2.526e-05,
+          "std": 0.00045343
+        }
+      }
+    },
+    {
+      "filename": "0022_WLTP_rep7.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep7",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_bytes": 11524558,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -1.684e-05,
+          "max": 17.68653107,
+          "mean": 5.8806324,
+          "std": 5.1699748
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00037104,
+          "mean": 0.00017296,
+          "std": 0.00011068
+        },
+        "Q": {
+          "min": -875.61364746,
+          "max": 296180.46875,
+          "mean": 35774.23046875,
+          "std": 49943.97265625
+        },
+        "current": {
+          "min": -59.25357437,
+          "max": 59.25357437,
+          "mean": 0.89159912,
+          "std": 21.4500103
+        },
+        "soc": {
+          "min": 0.37079862,
+          "max": 0.39390811,
+          "mean": 0.38292852,
+          "std": 0.00659297
+        },
+        "voltage": {
+          "min": 1.99252486,
+          "max": 3.7046349,
+          "mean": 2.9181695,
+          "std": 0.33894897
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 53.68006897,
+          "mean": 7.22243452,
+          "std": 9.78936672
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.07417963,
+          "mean": 0.00989814,
+          "std": 0.01369386
+        },
+        "Q_rev": {
+          "min": -5.56616068,
+          "max": 5.48260498,
+          "mean": -0.07748695,
+          "std": 1.98143923
+        },
+        "epsilon_lithiation": {
+          "min": -5.48e-06,
+          "max": 0.00024631,
+          "mean": 0.00011415,
+          "std": 7.18e-05
+        },
+        "c_s_surface": {
+          "min": 20340.31054688,
+          "max": 20615.23632812,
+          "mean": 20465.16601562,
+          "std": 70.75474548
+        },
+        "c_s_average": {
+          "min": 20388.4453125,
+          "max": 20604.45117188,
+          "mean": 20491.07226562,
+          "std": 61.59838104
+        },
+        "overpotential": {
+          "min": -0.00125201,
+          "max": 0.00115034,
+          "mean": 2.564e-05,
+          "std": 0.00046233
+        }
+      }
+    },
+    {
+      "filename": "0023_WLTP_rep8.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep8",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_bytes": 11524558,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -1.651e-05,
+          "max": 17.69550705,
+          "mean": 5.8839283,
+          "std": 5.17266464
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00037112,
+          "mean": 0.00017299,
+          "std": 0.0001107
+        },
+        "Q": {
+          "min": -875.25830078,
+          "max": 296316.25,
+          "mean": 35793.00390625,
+          "std": 49967.82421875
+        },
+        "current": {
+          "min": -59.25357437,
+          "max": 59.25357437,
+          "mean": 0.89159912,
+          "std": 21.4500103
+        },
+        "soc": {
+          "min": 0.84822273,
+          "max": 0.87133223,
+          "mean": 0.86035258,
+          "std": 0.00659297
+        },
+        "voltage": {
+          "min": 1.89444399,
+          "max": 3.60919309,
+          "mean": 2.82254887,
+          "std": 0.33919525
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 53.67229843,
+          "mean": 7.22153616,
+          "std": 9.78779888
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.10900015,
+          "mean": 0.01455028,
+          "std": 0.02014773
+        },
+        "Q_rev": {
+          "min": -5.56629992,
+          "max": 5.48270702,
+          "mean": -0.07748593,
+          "std": 1.98147368
+        },
+        "epsilon_lithiation": {
+          "min": -5.48e-06,
+          "max": 0.00024631,
+          "mean": 0.00011415,
+          "std": 7.18e-05
+        },
+        "c_s_surface": {
+          "min": 45054.171875,
+          "max": 45329.08203125,
+          "mean": 45179.0234375,
+          "std": 70.75250244
+        },
+        "c_s_average": {
+          "min": 45136.53515625,
+          "max": 45352.5390625,
+          "mean": 45239.16015625,
+          "std": 61.59837723
+        },
+        "overpotential": {
+          "min": -0.0018398,
+          "max": 0.00169313,
+          "mean": 3.877e-05,
+          "std": 0.00067951
+        }
+      }
+    },
+    {
+      "filename": "0024_WLTP_rep9.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep9",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_bytes": 11524558,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -1.669e-05,
+          "max": 17.69028473,
+          "mean": 5.88201714,
+          "std": 5.17109394
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00037107,
+          "mean": 0.00017297,
+          "std": 0.00011069
+        },
+        "Q": {
+          "min": -875.45666504,
+          "max": 296237.53125,
+          "mean": 35782.09765625,
+          "std": 49953.95703125
+        },
+        "current": {
+          "min": -59.25357437,
+          "max": 59.25357437,
+          "mean": 0.89159912,
+          "std": 21.4500103
+        },
+        "soc": {
+          "min": 0.18668421,
+          "max": 0.20979369,
+          "mean": 0.19881408,
+          "std": 0.00659297
+        },
+        "voltage": {
+          "min": 2.10071731,
+          "max": 3.80868125,
+          "mean": 3.0216713,
+          "std": 0.33889225
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 53.67682266,
+          "mean": 7.2220583,
+          "std": 9.78871059
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.08879456,
+          "mean": 0.01184752,
+          "std": 0.01638528
+        },
+        "Q_rev": {
+          "min": -5.56621885,
+          "max": 5.48264742,
+          "mean": -0.07748654,
+          "std": 1.98145366
+        },
+        "epsilon_lithiation": {
+          "min": -5.48e-06,
+          "max": 0.00024631,
+          "mean": 0.00011415,
+          "std": 7.18e-05
+        },
+        "c_s_surface": {
+          "min": 10809.62792969,
+          "max": 11084.54785156,
+          "mean": 10934.48144531,
+          "std": 70.75380707
+        },
+        "c_s_average": {
+          "min": 10844.56152344,
+          "max": 11060.56835938,
+          "mean": 10947.18847656,
+          "std": 61.59838486
+        },
+        "overpotential": {
+          "min": -0.00149867,
+          "max": 0.00137619,
+          "mean": 3.039e-05,
+          "std": 0.00055342
+        }
+      }
+    },
+    {
+      "filename": "0025_WLTP_rep10.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep10",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_bytes": 11524562,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -1.647e-05,
+          "max": 17.69640923,
+          "mean": 5.88425922,
+          "std": 5.17293501
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00037113,
+          "mean": 0.00017299,
+          "std": 0.0001107
+        },
+        "Q": {
+          "min": -875.22271729,
+          "max": 296329.875,
+          "mean": 35794.89453125,
+          "std": 49970.22265625
+        },
+        "current": {
+          "min": -59.25357437,
+          "max": 59.25357437,
+          "mean": 0.89159912,
+          "std": 21.4500103
+        },
+        "soc": {
+          "min": 0.85720307,
+          "max": 0.88031256,
+          "mean": 0.86933297,
+          "std": 0.00659297
+        },
+        "voltage": {
+          "min": 1.89388382,
+          "max": 3.60876918,
+          "mean": 2.82209229,
+          "std": 0.33921516
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 53.67152023,
+          "mean": 7.22144604,
+          "std": 9.78764153
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.11249886,
+          "mean": 0.0150179,
+          "std": 0.02079668
+        },
+        "Q_rev": {
+          "min": -5.56631374,
+          "max": 5.48271704,
+          "mean": -0.07748581,
+          "std": 1.98147702
+        },
+        "epsilon_lithiation": {
+          "min": -5.48e-06,
+          "max": 0.00024631,
+          "mean": 0.00011415,
+          "std": 7.18e-05
+        },
+        "c_s_surface": {
+          "min": 45519.0390625,
+          "max": 45793.94921875,
+          "mean": 45643.890625,
+          "std": 70.75227356
+        },
+        "c_s_average": {
+          "min": 45602.04296875,
+          "max": 45818.05078125,
+          "mean": 45704.671875,
+          "std": 61.59837723
+        },
+        "overpotential": {
+          "min": -0.00189887,
+          "max": 0.00174771,
+          "mean": 4.011e-05,
+          "std": 0.00070134
+        }
+      }
+    },
+    {
+      "filename": "0026_WLTP_rep11.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep11",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_bytes": 11524562,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -1.647e-05,
+          "max": 17.69650841,
+          "mean": 5.88429594,
+          "std": 5.17296505
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00037113,
+          "mean": 0.00017299,
+          "std": 0.0001107
+        },
+        "Q": {
+          "min": -875.21881104,
+          "max": 296331.375,
+          "mean": 35795.1015625,
+          "std": 49970.48828125
+        },
+        "current": {
+          "min": -59.25357437,
+          "max": 59.25357437,
+          "mean": 0.89159912,
+          "std": 21.4500103
+        },
+        "soc": {
+          "min": 0.85813314,
+          "max": 0.88124263,
+          "mean": 0.87026304,
+          "std": 0.00659297
+        },
+        "voltage": {
+          "min": 1.89382946,
+          "max": 3.60872936,
+          "mean": 2.8220489,
+          "std": 0.33921733
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 53.6714325,
+          "mean": 7.22143602,
+          "std": 9.78762436
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.11288582,
+          "mean": 0.01506962,
+          "std": 0.02086847
+        },
+        "Q_rev": {
+          "min": -5.56631517,
+          "max": 5.48271847,
+          "mean": -0.07748578,
+          "std": 1.98147738
+        },
+        "epsilon_lithiation": {
+          "min": -5.48e-06,
+          "max": 0.00024631,
+          "mean": 0.00011415,
+          "std": 7.18e-05
+        },
+        "c_s_surface": {
+          "min": 45567.18359375,
+          "max": 45842.09375,
+          "mean": 45692.03515625,
+          "std": 70.75225067
+        },
+        "c_s_average": {
+          "min": 45650.25390625,
+          "max": 45866.26171875,
+          "mean": 45752.8828125,
+          "std": 61.59837723
+        },
+        "overpotential": {
+          "min": -0.0019054,
+          "max": 0.00175375,
+          "mean": 4.026e-05,
+          "std": 0.00070376
+        }
+      }
+    },
+    {
+      "filename": "0027_WLTP_rep12.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep12",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_bytes": 11524562,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -1.685e-05,
+          "max": 17.68611908,
+          "mean": 5.88048077,
+          "std": 5.16985226
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00037103,
+          "mean": 0.00017296,
+          "std": 0.00011068
+        },
+        "Q": {
+          "min": -875.63134766,
+          "max": 296174.1875,
+          "mean": 35773.3671875,
+          "std": 49942.875
+        },
+        "current": {
+          "min": -59.25357437,
+          "max": 59.25357437,
+          "mean": 0.89159912,
+          "std": 21.4500103
+        },
+        "soc": {
+          "min": 0.4625825,
+          "max": 0.48569196,
+          "mean": 0.47471237,
+          "std": 0.00659297
+        },
+        "voltage": {
+          "min": 1.96644139,
+          "max": 3.67899871,
+          "mean": 2.89258361,
+          "std": 0.33895785
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 53.68042374,
+          "mean": 7.22247648,
+          "std": 9.7894392
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.07257367,
+          "mean": 0.00968411,
+          "std": 0.01339904
+        },
+        "Q_rev": {
+          "min": -5.56615448,
+          "max": 5.48260021,
+          "mean": -0.077487,
+          "std": 1.98143768
+        },
+        "epsilon_lithiation": {
+          "min": -5.48e-06,
+          "max": 0.00024631,
+          "mean": 0.00011415,
+          "std": 7.18e-05
+        },
+        "c_s_surface": {
+          "min": 25091.50195312,
+          "max": 25366.42773438,
+          "mean": 25216.359375,
+          "std": 70.75485229
+        },
+        "c_s_average": {
+          "min": 25146.21679688,
+          "max": 25362.22460938,
+          "mean": 25248.84570312,
+          "std": 61.59838867
+        },
+        "overpotential": {
+          "min": -0.00122491,
+          "max": 0.00112563,
+          "mean": 2.516e-05,
+          "std": 0.00045232
+        }
+      }
+    },
+    {
+      "filename": "0028_WLTP_rep13.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep13",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_bytes": 11524562,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -1.654e-05,
+          "max": 17.69449043,
+          "mean": 5.88355494,
+          "std": 5.17235994
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00037111,
+          "mean": 0.00017299,
+          "std": 0.0001107
+        },
+        "Q": {
+          "min": -875.29846191,
+          "max": 296300.84375,
+          "mean": 35790.87890625,
+          "std": 49965.125
+        },
+        "current": {
+          "min": -59.25357437,
+          "max": 59.25357437,
+          "mean": 0.89159912,
+          "std": 21.4500103
+        },
+        "soc": {
+          "min": 0.83669269,
+          "max": 0.85980219,
+          "mean": 0.84882259,
+          "std": 0.00659297
+        },
+        "voltage": {
+          "min": 1.89525843,
+          "max": 3.60984445,
+          "mean": 2.82323551,
+          "std": 0.33917242
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 53.67317963,
+          "mean": 7.22163773,
+          "std": 9.78797722
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.10505667,
+          "mean": 0.01402329,
+          "std": 0.01941652
+        },
+        "Q_rev": {
+          "min": -5.56628418,
+          "max": 5.48269558,
+          "mean": -0.07748602,
+          "std": 1.98146975
+        },
+        "epsilon_lithiation": {
+          "min": -5.48e-06,
+          "max": 0.00024631,
+          "mean": 0.00011415,
+          "std": 7.18e-05
+        },
+        "c_s_surface": {
+          "min": 44457.3203125,
+          "max": 44732.234375,
+          "mean": 44582.171875,
+          "std": 70.75276184
+        },
+        "c_s_average": {
+          "min": 44538.85546875,
+          "max": 44754.86328125,
+          "mean": 44641.48046875,
+          "std": 61.59837723
+        },
+        "overpotential": {
+          "min": -0.00177323,
+          "max": 0.00163163,
+          "mean": 3.728e-05,
+          "std": 0.00065491
+        }
+      }
+    },
+    {
+      "filename": "0029_WLTP_rep14.npz",
+      "cycle": "WLTP",
+      "run_id": "WLTP_rep14",
+      "n_timesteps": 180000,
+      "duration_s": 1799.99,
+      "size_bytes": 11524562,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -1.685e-05,
+          "max": 17.68626404,
+          "mean": 5.88053322,
+          "std": 5.16989613
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00037104,
+          "mean": 0.00017296,
+          "std": 0.00011068
+        },
+        "Q": {
+          "min": -875.6260376,
+          "max": 296176.375,
+          "mean": 35773.66796875,
+          "std": 49943.26171875
+        },
+        "current": {
+          "min": -59.25357437,
+          "max": 59.25357437,
+          "mean": 0.89159912,
+          "std": 21.4500103
+        },
+        "soc": {
+          "min": 0.53802109,
+          "max": 0.56113052,
+          "mean": 0.55015093,
+          "std": 0.00659297
+        },
+        "voltage": {
+          "min": 1.9480834,
+          "max": 3.66077757,
+          "mean": 2.87436581,
+          "std": 0.33896518
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 53.68029785,
+          "mean": 7.2224617,
+          "std": 9.78941345
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.07313415,
+          "mean": 0.00975915,
+          "std": 0.01350387
+        },
+        "Q_rev": {
+          "min": -5.56615639,
+          "max": 5.48260212,
+          "mean": -0.07748698,
+          "std": 1.98143828
+        },
+        "epsilon_lithiation": {
+          "min": -5.48e-06,
+          "max": 0.00024631,
+          "mean": 0.00011415,
+          "std": 7.18e-05
+        },
+        "c_s_surface": {
+          "min": 28996.58007812,
+          "max": 29271.50585938,
+          "mean": 29121.43359375,
+          "std": 70.75481415
+        },
+        "c_s_average": {
+          "min": 29056.70507812,
+          "max": 29272.7109375,
+          "mean": 29159.33203125,
+          "std": 61.59838104
+        },
+        "overpotential": {
+          "min": -0.00123438,
+          "max": 0.00113447,
+          "mean": 2.541e-05,
+          "std": 0.00045582
+        }
+      }
+    },
+    {
+      "filename": "0030_highway_overtake_rep0.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep0",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_bytes": 196654,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -9.34e-06,
+          "max": 10.5994215,
+          "mean": 8.16427231,
+          "std": 3.5913105
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00025036,
+          "mean": 0.00018005,
+          "std": 8.129e-05
+        },
+        "Q": {
+          "min": -491.52685547,
+          "max": 3552194.25,
+          "mean": 892378.875,
+          "std": 1146216.375
+        },
+        "current": {
+          "min": 0.0,
+          "max": 199.99900818,
+          "mean": 79.41455078,
+          "std": 66.46824646
+        },
+        "soc": {
+          "min": 0.61687535,
+          "max": 0.63010973,
+          "mean": 0.62111503,
+          "std": 0.00419962
+        },
+        "voltage": {
+          "min": 2.83561635,
+          "max": 6.49172449,
+          "mean": 4.18716908,
+          "std": 1.18939269
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 727.53051758,
+          "mean": 185.47952271,
+          "std": 234.83222961
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.97036535,
+          "mean": 0.25105837,
+          "std": 0.31602803
+        },
+        "Q_rev": {
+          "min": -18.10915756,
+          "max": 0.0,
+          "mean": -7.25479221,
+          "std": 6.03701639
+        },
+        "epsilon_lithiation": {
+          "min": 0.0,
+          "max": 0.00014437,
+          "mean": 9.841e-05,
+          "std": 4.572e-05
+        },
+        "c_s_surface": {
+          "min": 32617.63085938,
+          "max": 32872.52734375,
+          "mean": 32799.4921875,
+          "std": 57.94381714
+        },
+        "c_s_average": {
+          "min": 32662.80664062,
+          "max": 32786.65625,
+          "mean": 32747.23242188,
+          "std": 39.2179718
+        },
+        "overpotential": {
+          "min": 0.0,
+          "max": 0.00486064,
+          "mean": 0.00183375,
+          "std": 0.00159192
+        }
+      }
+    },
+    {
+      "filename": "0031_highway_overtake_rep1.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep1",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_bytes": 196654,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -9.33e-06,
+          "max": 10.60209846,
+          "mean": 8.16633987,
+          "std": 3.59220791
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00025039,
+          "mean": 0.00018007,
+          "std": 8.13e-05
+        },
+        "Q": {
+          "min": -491.36178589,
+          "max": 3553102.5,
+          "mean": 892604.3125,
+          "std": 1146505.25
+        },
+        "current": {
+          "min": 0.0,
+          "max": 199.99900818,
+          "mean": 79.41455078,
+          "std": 66.46824646
+        },
+        "soc": {
+          "min": 0.78413123,
+          "max": 0.79736561,
+          "mean": 0.78837091,
+          "std": 0.00419962
+        },
+        "voltage": {
+          "min": 2.80700755,
+          "max": 6.46370554,
+          "mean": 4.15796614,
+          "std": 1.18999863
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 727.51318359,
+          "mean": 185.47291565,
+          "std": 234.82498169
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.16951513,
+          "mean": 0.30279353,
+          "std": 0.38109064
+        },
+        "Q_rev": {
+          "min": -18.10921669,
+          "max": 0.0,
+          "mean": -7.25483131,
+          "std": 6.03704071
+        },
+        "epsilon_lithiation": {
+          "min": 0.0,
+          "max": 0.00014437,
+          "mean": 9.841e-05,
+          "std": 4.572e-05
+        },
+        "c_s_surface": {
+          "min": 41275.62890625,
+          "max": 41530.51953125,
+          "mean": 41457.4921875,
+          "std": 57.94158173
+        },
+        "c_s_average": {
+          "min": 41332.80078125,
+          "max": 41456.6484375,
+          "mean": 41417.22265625,
+          "std": 39.21794128
+        },
+        "overpotential": {
+          "min": 0.0,
+          "max": 0.00585753,
+          "mean": 0.0022117,
+          "std": 0.00191951
+        }
+      }
+    },
+    {
+      "filename": "0032_highway_overtake_rep2.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep2",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_bytes": 196654,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -9.34e-06,
+          "max": 10.59895611,
+          "mean": 8.16391373,
+          "std": 3.59115458
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00025036,
+          "mean": 0.00018005,
+          "std": 8.129e-05
+        },
+        "Q": {
+          "min": -491.55484009,
+          "max": 3552037.0,
+          "mean": 892339.8125,
+          "std": 1146166.25
+        },
+        "current": {
+          "min": 0.0,
+          "max": 199.99900818,
+          "mean": 79.41455078,
+          "std": 66.46824646
+        },
+        "soc": {
+          "min": 0.50062895,
+          "max": 0.51386333,
+          "mean": 0.50486863,
+          "std": 0.00419962
+        },
+        "voltage": {
+          "min": 2.86226845,
+          "max": 6.51829576,
+          "mean": 4.21398592,
+          "std": 1.18926644
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 727.5335083,
+          "mean": 185.48066711,
+          "std": 234.83348083
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.93588173,
+          "mean": 0.2420841,
+          "std": 0.30474415
+        },
+        "Q_rev": {
+          "min": -18.10914803,
+          "max": 0.0,
+          "mean": -7.25478506,
+          "std": 6.0370121
+        },
+        "epsilon_lithiation": {
+          "min": 0.0,
+          "max": 0.00014437,
+          "mean": 9.841e-05,
+          "std": 4.572e-05
+        },
+        "c_s_surface": {
+          "min": 26600.13671875,
+          "max": 26855.03320312,
+          "mean": 26782.00195312,
+          "std": 57.94420624
+        },
+        "c_s_average": {
+          "min": 26636.97851562,
+          "max": 26760.82617188,
+          "mean": 26721.40234375,
+          "std": 39.21795654
+        },
+        "overpotential": {
+          "min": 0.0,
+          "max": 0.00468811,
+          "mean": 0.00176822,
+          "std": 0.00153512
+        }
+      }
+    },
+    {
+      "filename": "0033_highway_overtake_rep3.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep3",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_bytes": 196654,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -9.32e-06,
+          "max": 10.60517406,
+          "mean": 8.16871452,
+          "std": 3.59323931
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00025042,
+          "mean": 0.0001801,
+          "std": 8.131e-05
+        },
+        "Q": {
+          "min": -491.17352295,
+          "max": 3554144.25,
+          "mean": 892863.3125,
+          "std": 1146836.875
+        },
+        "current": {
+          "min": 0.0,
+          "max": 199.99900818,
+          "mean": 79.41455078,
+          "std": 66.46824646
+        },
+        "soc": {
+          "min": 0.85565221,
+          "max": 0.86888659,
+          "mean": 0.85989183,
+          "std": 0.00419962
+        },
+        "voltage": {
+          "min": 2.80138302,
+          "max": 6.45893383,
+          "mean": 4.15214825,
+          "std": 1.19053221
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 727.49334717,
+          "mean": 185.46531677,
+          "std": 234.81666565
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.39788115,
+          "mean": 0.36222225,
+          "std": 0.45579579
+        },
+        "Q_rev": {
+          "min": -18.10928154,
+          "max": 0.0,
+          "mean": -7.25487614,
+          "std": 6.03706741
+        },
+        "epsilon_lithiation": {
+          "min": 0.0,
+          "max": 0.00014437,
+          "mean": 9.841e-05,
+          "std": 4.572e-05
+        },
+        "c_s_surface": {
+          "min": 44977.9140625,
+          "max": 45232.79296875,
+          "mean": 45159.765625,
+          "std": 57.93901825
+        },
+        "c_s_average": {
+          "min": 45040.2109375,
+          "max": 45164.05859375,
+          "mean": 45124.6328125,
+          "std": 39.21792984
+        },
+        "overpotential": {
+          "min": 0.0,
+          "max": 0.00700047,
+          "mean": 0.00264593,
+          "std": 0.00229558
+        }
+      }
+    },
+    {
+      "filename": "0034_highway_overtake_rep4.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep4",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_bytes": 196654,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -9.33e-06,
+          "max": 10.60152626,
+          "mean": 8.16589832,
+          "std": 3.59201622
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00025038,
+          "mean": 0.00018007,
+          "std": 8.13e-05
+        },
+        "Q": {
+          "min": -491.39700317,
+          "max": 3552908.75,
+          "mean": 892556.125,
+          "std": 1146443.625
+        },
+        "current": {
+          "min": 0.0,
+          "max": 199.99900818,
+          "mean": 79.41455078,
+          "std": 66.46824646
+        },
+        "soc": {
+          "min": 0.76288593,
+          "max": 0.77612031,
+          "mean": 0.76712555,
+          "std": 0.00419962
+        },
+        "voltage": {
+          "min": 2.80954647,
+          "max": 6.46610594,
+          "mean": 4.16059828,
+          "std": 1.18988025
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 727.51690674,
+          "mean": 185.47431946,
+          "std": 234.82653809
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.12701893,
+          "mean": 0.29174885,
+          "std": 0.36720255
+        },
+        "Q_rev": {
+          "min": -18.10920334,
+          "max": 0.0,
+          "mean": -7.25482273,
+          "std": 6.03703499
+        },
+        "epsilon_lithiation": {
+          "min": 0.0,
+          "max": 0.00014437,
+          "mean": 9.841e-05,
+          "std": 4.572e-05
+        },
+        "c_s_surface": {
+          "min": 40175.8671875,
+          "max": 40430.75390625,
+          "mean": 40357.7265625,
+          "std": 57.94208908
+        },
+        "c_s_average": {
+          "min": 40231.51171875,
+          "max": 40355.359375,
+          "mean": 40315.9375,
+          "std": 39.2179451
+        },
+        "overpotential": {
+          "min": 0.0,
+          "max": 0.00564481,
+          "mean": 0.002131,
+          "std": 0.00184959
+        }
+      }
+    },
+    {
+      "filename": "0035_highway_overtake_rep5.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep5",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_bytes": 196654,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -9.34e-06,
+          "max": 10.59904575,
+          "mean": 8.16398239,
+          "std": 3.59118462
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00025036,
+          "mean": 0.00018005,
+          "std": 8.129e-05
+        },
+        "Q": {
+          "min": -491.54971313,
+          "max": 3552067.0,
+          "mean": 892347.3125,
+          "std": 1146176.0
+        },
+        "current": {
+          "min": 0.0,
+          "max": 199.99900818,
+          "mean": 79.41455078,
+          "std": 66.46824646
+        },
+        "soc": {
+          "min": 0.54505587,
+          "max": 0.55829024,
+          "mean": 0.54929554,
+          "std": 0.00419962
+        },
+        "voltage": {
+          "min": 2.85176778,
+          "max": 6.50779963,
+          "mean": 4.20342064,
+          "std": 1.18930268
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 727.53295898,
+          "mean": 185.48043823,
+          "std": 234.83322144
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.94247282,
+          "mean": 0.24380651,
+          "std": 0.3069084
+        },
+        "Q_rev": {
+          "min": -18.10914993,
+          "max": 0.0,
+          "mean": -7.25478697,
+          "std": 6.03701305
+        },
+        "epsilon_lithiation": {
+          "min": 0.0,
+          "max": 0.00014437,
+          "mean": 9.841e-05,
+          "std": 4.572e-05
+        },
+        "c_s_surface": {
+          "min": 28899.89257812,
+          "max": 29154.7890625,
+          "mean": 29081.75976562,
+          "std": 57.94414139
+        },
+        "c_s_average": {
+          "min": 28939.91992188,
+          "max": 29063.76953125,
+          "mean": 29024.34570312,
+          "std": 39.21796036
+        },
+        "overpotential": {
+          "min": 0.0,
+          "max": 0.00472105,
+          "mean": 0.00178079,
+          "std": 0.00154601
+        }
+      }
+    },
+    {
+      "filename": "0036_highway_overtake_rep6.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep6",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_bytes": 196654,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -9.33e-06,
+          "max": 10.6019783,
+          "mean": 8.16624737,
+          "std": 3.59216785
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00025039,
+          "mean": 0.00018007,
+          "std": 8.13e-05
+        },
+        "Q": {
+          "min": -491.36914062,
+          "max": 3553062.0,
+          "mean": 892594.1875,
+          "std": 1146492.25
+        },
+        "current": {
+          "min": 0.0,
+          "max": 199.99900818,
+          "mean": 79.41455078,
+          "std": 66.46824646
+        },
+        "soc": {
+          "min": 0.78000557,
+          "max": 0.79323995,
+          "mean": 0.78424525,
+          "std": 0.00419962
+        },
+        "voltage": {
+          "min": 2.80747008,
+          "max": 6.46413851,
+          "mean": 4.15844631,
+          "std": 1.18997443
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 727.51397705,
+          "mean": 185.47319031,
+          "std": 234.82528687
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.16063464,
+          "mean": 0.30048519,
+          "std": 0.37818813
+        },
+        "Q_rev": {
+          "min": -18.10921288,
+          "max": 0.0,
+          "mean": -7.25482988,
+          "std": 6.0370388
+        },
+        "epsilon_lithiation": {
+          "min": 0.0,
+          "max": 0.00014437,
+          "mean": 9.841e-05,
+          "std": 4.572e-05
+        },
+        "c_s_surface": {
+          "min": 41062.06640625,
+          "max": 41316.953125,
+          "mean": 41243.92578125,
+          "std": 57.9417038
+        },
+        "c_s_average": {
+          "min": 41118.9375,
+          "max": 41242.7890625,
+          "mean": 41203.3671875,
+          "std": 39.21796417
+        },
+        "overpotential": {
+          "min": 0.0,
+          "max": 0.00581308,
+          "mean": 0.00219483,
+          "std": 0.0019049
+        }
+      }
+    },
+    {
+      "filename": "0037_highway_overtake_rep7.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep7",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_bytes": 196654,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -9.33e-06,
+          "max": 10.6007185,
+          "mean": 8.16527462,
+          "std": 3.59174514
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00025037,
+          "mean": 0.00018006,
+          "std": 8.13e-05
+        },
+        "Q": {
+          "min": -491.44683838,
+          "max": 3552634.75,
+          "mean": 892488.1875,
+          "std": 1146356.375
+        },
+        "current": {
+          "min": 0.0,
+          "max": 199.99900818,
+          "mean": 79.41455078,
+          "std": 66.46824646
+        },
+        "soc": {
+          "min": 0.7244361,
+          "max": 0.73767048,
+          "mean": 0.72867578,
+          "std": 0.00419962
+        },
+        "voltage": {
+          "min": 2.81508565,
+          "max": 6.47146273,
+          "mean": 4.16630602,
+          "std": 1.1897006
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 727.52209473,
+          "mean": 185.47628784,
+          "std": 234.82870483
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.06691575,
+          "mean": 0.27613425,
+          "std": 0.34756604
+        },
+        "Q_rev": {
+          "min": -18.10918617,
+          "max": 0.0,
+          "mean": -7.25481129,
+          "std": 6.03702736
+        },
+        "epsilon_lithiation": {
+          "min": 0.0,
+          "max": 0.00014437,
+          "mean": 9.841e-05,
+          "std": 4.572e-05
+        },
+        "c_s_surface": {
+          "min": 38185.51171875,
+          "max": 38440.40234375,
+          "mean": 38367.375,
+          "std": 57.94277191
+        },
+        "c_s_average": {
+          "min": 38238.3984375,
+          "max": 38362.25,
+          "mean": 38322.828125,
+          "std": 39.21798325
+        },
+        "overpotential": {
+          "min": 0.0,
+          "max": 0.00534395,
+          "mean": 0.00201693,
+          "std": 0.00175072
+        }
+      }
+    },
+    {
+      "filename": "0038_highway_overtake_rep8.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep8",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_bytes": 196654,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -9.33e-06,
+          "max": 10.60067463,
+          "mean": 8.16524506,
+          "std": 3.59172654
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00025037,
+          "mean": 0.00018006,
+          "std": 8.13e-05
+        },
+        "Q": {
+          "min": -491.44140625,
+          "max": 3552624.25,
+          "mean": 892484.4375,
+          "std": 1146351.875
+        },
+        "current": {
+          "min": 0.0,
+          "max": 199.99900818,
+          "mean": 79.41455078,
+          "std": 66.46824646
+        },
+        "soc": {
+          "min": 0.24428207,
+          "max": 0.25751644,
+          "mean": 0.24852178,
+          "std": 0.00419962
+        },
+        "voltage": {
+          "min": 2.95409203,
+          "max": 6.61200237,
+          "mean": 4.3098855,
+          "std": 1.18809545
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 727.52203369,
+          "mean": 185.47637939,
+          "std": 234.82873535
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.06480193,
+          "mean": 0.27534103,
+          "std": 0.34661722
+        },
+        "Q_rev": {
+          "min": -18.10918617,
+          "max": 0.0,
+          "mean": -7.25481033,
+          "std": 6.03702736
+        },
+        "epsilon_lithiation": {
+          "min": 0.0,
+          "max": 0.00014437,
+          "mean": 9.841e-05,
+          "std": 4.572e-05
+        },
+        "c_s_surface": {
+          "min": 13330.33886719,
+          "max": 13585.23046875,
+          "mean": 13512.203125,
+          "std": 57.94277573
+        },
+        "c_s_average": {
+          "min": 13348.80175781,
+          "max": 13472.65039062,
+          "mean": 13433.2265625,
+          "std": 39.21794891
+        },
+        "overpotential": {
+          "min": 0.0,
+          "max": 0.00533452,
+          "mean": 0.00201133,
+          "std": 0.00174611
+        }
+      }
+    },
+    {
+      "filename": "0039_highway_overtake_rep9.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep9",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_bytes": 196654,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -9.33e-06,
+          "max": 10.60007763,
+          "mean": 8.16478157,
+          "std": 3.5915277
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00025037,
+          "mean": 0.00018006,
+          "std": 8.13e-05
+        },
+        "Q": {
+          "min": -491.48043823,
+          "max": 3552420.5,
+          "mean": 892434.1875,
+          "std": 1146287.375
+        },
+        "current": {
+          "min": 0.0,
+          "max": 199.99900818,
+          "mean": 79.41455078,
+          "std": 66.46824646
+        },
+        "soc": {
+          "min": 0.28377616,
+          "max": 0.29701054,
+          "mean": 0.28801587,
+          "std": 0.00419962
+        },
+        "voltage": {
+          "min": 2.93157864,
+          "max": 6.58882046,
+          "mean": 4.28592205,
+          "std": 1.18851197
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 727.52600098,
+          "mean": 185.4778595,
+          "std": 234.8303833
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.02006185,
+          "mean": 0.26378605,
+          "std": 0.33207166
+        },
+        "Q_rev": {
+          "min": -18.10917282,
+          "max": 0.0,
+          "mean": -7.25480223,
+          "std": 6.03702211
+        },
+        "epsilon_lithiation": {
+          "min": 0.0,
+          "max": 0.00014437,
+          "mean": 9.841e-05,
+          "std": 4.572e-05
+        },
+        "c_s_surface": {
+          "min": 15374.75,
+          "max": 15629.64355469,
+          "mean": 15556.61425781,
+          "std": 57.94326782
+        },
+        "c_s_average": {
+          "min": 15396.04492188,
+          "max": 15519.89355469,
+          "mean": 15480.46972656,
+          "std": 39.21795654
+        },
+        "overpotential": {
+          "min": 0.0,
+          "max": 0.00511025,
+          "mean": 0.00192687,
+          "std": 0.00167283
+        }
+      }
+    },
+    {
+      "filename": "0040_highway_overtake_rep10.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep10",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_bytes": 196658,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -9.34e-06,
+          "max": 10.5993824,
+          "mean": 8.16424179,
+          "std": 3.59129739
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00025036,
+          "mean": 0.00018005,
+          "std": 8.129e-05
+        },
+        "Q": {
+          "min": -491.52923584,
+          "max": 3552181.25,
+          "mean": 892375.75,
+          "std": 1146212.25
+        },
+        "current": {
+          "min": 0.0,
+          "max": 199.99900818,
+          "mean": 79.41455078,
+          "std": 66.46824646
+        },
+        "soc": {
+          "min": 0.61154026,
+          "max": 0.62477463,
+          "mean": 0.61577994,
+          "std": 0.00419962
+        },
+        "voltage": {
+          "min": 2.83677077,
+          "max": 6.49287081,
+          "mean": 4.18833351,
+          "std": 1.18938363
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 727.53076172,
+          "mean": 185.479599,
+          "std": 234.83232117
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.96747464,
+          "mean": 0.25030735,
+          "std": 0.31508347
+        },
+        "Q_rev": {
+          "min": -18.10915756,
+          "max": 0.0,
+          "mean": -7.25479221,
+          "std": 6.03701639
+        },
+        "epsilon_lithiation": {
+          "min": 0.0,
+          "max": 0.00014437,
+          "mean": 9.841e-05,
+          "std": 4.572e-05
+        },
+        "c_s_surface": {
+          "min": 32341.4609375,
+          "max": 32596.35546875,
+          "mean": 32523.32617188,
+          "std": 57.9438591
+        },
+        "c_s_average": {
+          "min": 32386.25390625,
+          "max": 32510.10351562,
+          "mean": 32470.67773438,
+          "std": 39.21796417
+        },
+        "overpotential": {
+          "min": 0.0,
+          "max": 0.00484617,
+          "mean": 0.00182827,
+          "std": 0.00158717
+        }
+      }
+    },
+    {
+      "filename": "0041_highway_overtake_rep11.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep11",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_bytes": 196658,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -9.33e-06,
+          "max": 10.60125828,
+          "mean": 8.16569138,
+          "std": 3.59192634
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00025038,
+          "mean": 0.00018007,
+          "std": 8.13e-05
+        },
+        "Q": {
+          "min": -491.4135437,
+          "max": 3552817.75,
+          "mean": 892533.5,
+          "std": 1146414.625
+        },
+        "current": {
+          "min": 0.0,
+          "max": 199.99900818,
+          "mean": 79.41455078,
+          "std": 66.46824646
+        },
+        "soc": {
+          "min": 0.7513985,
+          "max": 0.76463288,
+          "mean": 0.75563818,
+          "std": 0.00419962
+        },
+        "voltage": {
+          "min": 2.81107831,
+          "max": 6.46757507,
+          "mean": 4.1621809,
+          "std": 1.18982208
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 727.51861572,
+          "mean": 185.47496033,
+          "std": 234.82723999
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.10704911,
+          "mean": 0.28656003,
+          "std": 0.36067745
+        },
+        "Q_rev": {
+          "min": -18.10919762,
+          "max": 0.0,
+          "mean": -7.25481892,
+          "std": 6.03703213
+        },
+        "epsilon_lithiation": {
+          "min": 0.0,
+          "max": 0.00014437,
+          "mean": 9.841e-05,
+          "std": 4.572e-05
+        },
+        "c_s_surface": {
+          "min": 39581.21875,
+          "max": 39836.109375,
+          "mean": 39763.08203125,
+          "std": 57.94228363
+        },
+        "c_s_average": {
+          "min": 39636.04296875,
+          "max": 39759.890625,
+          "mean": 39720.46484375,
+          "std": 39.21793747
+        },
+        "overpotential": {
+          "min": 0.0,
+          "max": 0.00554484,
+          "mean": 0.0020931,
+          "std": 0.00181674
+        }
+      }
+    },
+    {
+      "filename": "0042_highway_overtake_rep12.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep12",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_bytes": 196658,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -9.34e-06,
+          "max": 10.59926224,
+          "mean": 8.16414928,
+          "std": 3.5912571
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00025036,
+          "mean": 0.00018005,
+          "std": 8.129e-05
+        },
+        "Q": {
+          "min": -491.53659058,
+          "max": 3552140.5,
+          "mean": 892365.5625,
+          "std": 1146199.25
+        },
+        "current": {
+          "min": 0.0,
+          "max": 199.99900818,
+          "mean": 79.41455078,
+          "std": 66.46824646
+        },
+        "soc": {
+          "min": 0.59306437,
+          "max": 0.60629874,
+          "mean": 0.59730405,
+          "std": 0.00419962
+        },
+        "voltage": {
+          "min": 2.8408339,
+          "max": 6.49690914,
+          "mean": 4.19242668,
+          "std": 1.18935561
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 727.53155518,
+          "mean": 185.47991943,
+          "std": 234.83265686
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.95854181,
+          "mean": 0.24798617,
+          "std": 0.31216419
+        },
+        "Q_rev": {
+          "min": -18.10915375,
+          "max": 0.0,
+          "mean": -7.25478983,
+          "std": 6.03701544
+        },
+        "epsilon_lithiation": {
+          "min": 0.0,
+          "max": 0.00014437,
+          "mean": 9.841e-05,
+          "std": 4.572e-05
+        },
+        "c_s_surface": {
+          "min": 31385.0546875,
+          "max": 31639.95117188,
+          "mean": 31566.91992188,
+          "std": 57.94397354
+        },
+        "c_s_average": {
+          "min": 31428.52539062,
+          "max": 31552.37304688,
+          "mean": 31512.94921875,
+          "std": 39.21797562
+        },
+        "overpotential": {
+          "min": 0.0,
+          "max": 0.00480146,
+          "mean": 0.00181131,
+          "std": 0.00157247
+        }
+      }
+    },
+    {
+      "filename": "0043_highway_overtake_rep13.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep13",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_bytes": 196658,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -9.34e-06,
+          "max": 10.59912395,
+          "mean": 8.16404343,
+          "std": 3.59120989
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00025036,
+          "mean": 0.00018005,
+          "std": 8.129e-05
+        },
+        "Q": {
+          "min": -491.54299927,
+          "max": 3552094.75,
+          "mean": 892353.875,
+          "std": 1146184.375
+        },
+        "current": {
+          "min": 0.0,
+          "max": 199.99900818,
+          "mean": 79.41455078,
+          "std": 66.46824646
+        },
+        "soc": {
+          "min": 0.40025055,
+          "max": 0.41348493,
+          "mean": 0.40449023,
+          "std": 0.00419962
+        },
+        "voltage": {
+          "min": 2.88820386,
+          "max": 6.54443836,
+          "mean": 4.24039507,
+          "std": 1.18912375
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 727.53234863,
+          "mean": 185.48025513,
+          "std": 234.83300781
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 0.94856143,
+          "mean": 0.24533097,
+          "std": 0.30883715
+        },
+        "Q_rev": {
+          "min": -18.10915184,
+          "max": 0.0,
+          "mean": -7.25478888,
+          "std": 6.03701353
+        },
+        "epsilon_lithiation": {
+          "min": 0.0,
+          "max": 0.00014437,
+          "mean": 9.841e-05,
+          "std": 4.572e-05
+        },
+        "c_s_surface": {
+          "min": 21404.046875,
+          "max": 21658.94335938,
+          "mean": 21585.9140625,
+          "std": 57.94407272
+        },
+        "c_s_average": {
+          "min": 21433.69335938,
+          "max": 21557.54101562,
+          "mean": 21518.1171875,
+          "std": 39.21795273
+        },
+        "overpotential": {
+          "min": 0.0,
+          "max": 0.00475179,
+          "mean": 0.00179197,
+          "std": 0.00155576
+        }
+      }
+    },
+    {
+      "filename": "0044_highway_overtake_rep14.npz",
+      "cycle": "highway_overtake",
+      "run_id": "highway_overtake_rep14",
+      "n_timesteps": 3000,
+      "duration_s": 29.99,
+      "size_bytes": 196658,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": -9.33e-06,
+          "max": 10.60052204,
+          "mean": 8.16512585,
+          "std": 3.591676
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 0.00025037,
+          "mean": 0.00018006,
+          "std": 8.13e-05
+        },
+        "Q": {
+          "min": -491.45135498,
+          "max": 3552572.25,
+          "mean": 892471.625,
+          "std": 1146335.5
+        },
+        "current": {
+          "min": 0.0,
+          "max": 199.99900818,
+          "mean": 79.41455078,
+          "std": 66.46824646
+        },
+        "soc": {
+          "min": 0.25323898,
+          "max": 0.26647335,
+          "mean": 0.25747865,
+          "std": 0.00419962
+        },
+        "voltage": {
+          "min": 2.94846487,
+          "max": 6.60620403,
+          "mean": 4.30388689,
+          "std": 1.18820214
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 727.52307129,
+          "mean": 185.47673035,
+          "std": 234.82914734
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.05341053,
+          "mean": 0.27239886,
+          "std": 0.34291366
+        },
+        "Q_rev": {
+          "min": -18.10918236,
+          "max": 0.0,
+          "mean": -7.25480843,
+          "std": 6.03702641
+        },
+        "epsilon_lithiation": {
+          "min": 0.0,
+          "max": 0.00014437,
+          "mean": 9.841e-05,
+          "std": 4.572e-05
+        },
+        "c_s_surface": {
+          "min": 13793.99316406,
+          "max": 14048.88574219,
+          "mean": 13975.85742188,
+          "std": 57.94290161
+        },
+        "c_s_average": {
+          "min": 13813.09863281,
+          "max": 13936.94726562,
+          "mean": 13897.52246094,
+          "std": 39.21796036
+        },
+        "overpotential": {
+          "min": 0.0,
+          "max": 0.00527742,
+          "mean": 0.00198982,
+          "std": 0.00172745
+        }
+      }
+    },
+    {
+      "filename": "0045_emergency_braking_rep0.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep0",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_bytes": 68662,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 1.32280958,
+          "mean": 0.99724436,
+          "std": 0.52471417
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 5.36e-06,
+          "mean": 2.47e-06,
+          "std": 1.1e-06
+        },
+        "Q": {
+          "min": -521.82476807,
+          "max": 6365122.0,
+          "mean": 330532.0,
+          "std": 955941.3125
+        },
+        "current": {
+          "min": -250.0,
+          "max": 25.0,
+          "mean": -17.9540863,
+          "std": 54.34774017
+        },
+        "soc": {
+          "min": 0.82318324,
+          "max": 0.82450962,
+          "mean": 0.82414222,
+          "std": 0.00047935
+        },
+        "voltage": {
+          "min": -2.19818687,
+          "max": 3.30525351,
+          "mean": 2.45501375,
+          "std": 1.07134116
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 1248.61157227,
+          "mean": 64.38848114,
+          "std": 186.45004272
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 2.04844618,
+          "mean": 0.1061572,
+          "std": 0.30681789
+        },
+        "Q_rev": {
+          "min": -2.2364316,
+          "max": 22.36433029,
+          "mean": 1.61175311,
+          "std": 4.87092161
+        },
+        "epsilon_lithiation": {
+          "min": -1.158e-05,
+          "max": 3.1e-06,
+          "mean": -7.51e-06,
+          "std": 5.27e-06
+        },
+        "c_s_surface": {
+          "min": 42569.515625,
+          "max": 42643.8984375,
+          "mean": 42601.76953125,
+          "std": 21.68770409
+        },
+        "c_s_average": {
+          "min": 42675.56640625,
+          "max": 42688.15625,
+          "mean": 42679.0625,
+          "std": 4.52345371
+        },
+        "overpotential": {
+          "min": -0.00819379,
+          "max": 0.00082301,
+          "mean": -0.00057631,
+          "std": 0.00176295
+        }
+      }
+    },
+    {
+      "filename": "0046_emergency_braking_rep1.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep1",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_bytes": 68662,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 1.3224231,
+          "mean": 0.99695176,
+          "std": 0.52456152
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 5.35e-06,
+          "mean": 2.46e-06,
+          "std": 1.1e-06
+        },
+        "Q": {
+          "min": -521.97912598,
+          "max": 6363224.0,
+          "mean": 330435.3125,
+          "std": 955660.375
+        },
+        "current": {
+          "min": -250.0,
+          "max": 25.0,
+          "mean": -17.9540863,
+          "std": 54.34774017
+        },
+        "soc": {
+          "min": 0.67407161,
+          "max": 0.67539799,
+          "mean": 0.67503065,
+          "std": 0.00047935
+        },
+        "voltage": {
+          "min": -2.17461824,
+          "max": 3.32712126,
+          "mean": 2.4770627,
+          "std": 1.07101321
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 1248.61218262,
+          "mean": 64.38882446,
+          "std": 186.45071411
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.66832018,
+          "mean": 0.08649006,
+          "std": 0.24995941
+        },
+        "Q_rev": {
+          "min": -2.23643136,
+          "max": 22.36432838,
+          "mean": 1.6117512,
+          "std": 4.87091875
+        },
+        "epsilon_lithiation": {
+          "min": -1.158e-05,
+          "max": 3.1e-06,
+          "mean": -7.51e-06,
+          "std": 5.27e-06
+        },
+        "c_s_surface": {
+          "min": 34850.75,
+          "max": 34925.13671875,
+          "mean": 34883.00390625,
+          "std": 21.68778992
+        },
+        "c_s_average": {
+          "min": 34946.11328125,
+          "max": 34958.703125,
+          "mean": 34949.609375,
+          "std": 4.52346373
+        },
+        "overpotential": {
+          "min": -0.00667328,
+          "max": 0.00066957,
+          "mean": -0.00046986,
+          "std": 0.00143623
+        }
+      }
+    },
+    {
+      "filename": "0047_emergency_braking_rep2.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep2",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_bytes": 68662,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 1.32232547,
+          "mean": 0.99687791,
+          "std": 0.52452296
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 5.35e-06,
+          "mean": 2.46e-06,
+          "std": 1.1e-06
+        },
+        "Q": {
+          "min": -522.01812744,
+          "max": 6362740.5,
+          "mean": 330410.875,
+          "std": 955589.125
+        },
+        "current": {
+          "min": -250.0,
+          "max": 25.0,
+          "mean": -17.9540863,
+          "std": 54.34774017
+        },
+        "soc": {
+          "min": 0.4498868,
+          "max": 0.45121315,
+          "mean": 0.45084569,
+          "std": 0.00047935
+        },
+        "voltage": {
+          "min": -2.12249374,
+          "max": 3.37880301,
+          "mean": 2.52876568,
+          "std": 1.0709281
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 1248.61230469,
+          "mean": 64.38890839,
+          "std": 186.45088196
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.57145917,
+          "mean": 0.08151821,
+          "std": 0.23554672
+        },
+        "Q_rev": {
+          "min": -2.23643136,
+          "max": 22.36432838,
+          "mean": 1.61175096,
+          "std": 4.8709178
+        },
+        "epsilon_lithiation": {
+          "min": -1.158e-05,
+          "max": 3.1e-06,
+          "mean": -7.51e-06,
+          "std": 5.27e-06
+        },
+        "c_s_surface": {
+          "min": 23245.8203125,
+          "max": 23320.20703125,
+          "mean": 23278.07617188,
+          "std": 21.6878376
+        },
+        "c_s_average": {
+          "min": 23325.109375,
+          "max": 23337.70117188,
+          "mean": 23328.60351562,
+          "std": 4.52343035
+        },
+        "overpotential": {
+          "min": -0.00628584,
+          "max": 0.00063068,
+          "mean": -0.00044306,
+          "std": 0.0013536
+        }
+      }
+    },
+    {
+      "filename": "0048_emergency_braking_rep3.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep3",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_bytes": 68662,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 1.32243049,
+          "mean": 0.99695742,
+          "std": 0.5245645
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 5.35e-06,
+          "mean": 2.46e-06,
+          "std": 1.1e-06
+        },
+        "Q": {
+          "min": -521.97613525,
+          "max": 6363250.0,
+          "mean": 330437.1875,
+          "std": 955665.25
+        },
+        "current": {
+          "min": -250.0,
+          "max": 25.0,
+          "mean": -17.9540863,
+          "std": 54.34774017
+        },
+        "soc": {
+          "min": 0.32091683,
+          "max": 0.32224318,
+          "mean": 0.32187578,
+          "std": 0.00047935
+        },
+        "voltage": {
+          "min": -2.08071685,
+          "max": 3.42098379,
+          "mean": 2.57076025,
+          "std": 1.0710057
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 1248.61218262,
+          "mean": 64.38881683,
+          "std": 186.45068359
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.67348707,
+          "mean": 0.08686756,
+          "std": 0.25094688
+        },
+        "Q_rev": {
+          "min": -2.23643136,
+          "max": 22.36432838,
+          "mean": 1.6117512,
+          "std": 4.87091875
+        },
+        "epsilon_lithiation": {
+          "min": -1.158e-05,
+          "max": 3.1e-06,
+          "mean": -7.51e-06,
+          "std": 5.27e-06
+        },
+        "c_s_surface": {
+          "min": 16569.69140625,
+          "max": 16644.078125,
+          "mean": 16601.9453125,
+          "std": 21.68779182
+        },
+        "c_s_average": {
+          "min": 16639.734375,
+          "max": 16652.32421875,
+          "mean": 16643.23046875,
+          "std": 4.52345848
+        },
+        "overpotential": {
+          "min": -0.00669395,
+          "max": 0.00067198,
+          "mean": -0.00047228,
+          "std": 0.00144237
+        }
+      }
+    },
+    {
+      "filename": "0049_emergency_braking_rep4.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep4",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_bytes": 68662,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 1.32278883,
+          "mean": 0.99722862,
+          "std": 0.52470601
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 5.36e-06,
+          "mean": 2.47e-06,
+          "std": 1.1e-06
+        },
+        "Q": {
+          "min": -521.83312988,
+          "max": 6365020.0,
+          "mean": 330526.8125,
+          "std": 955926.25
+        },
+        "current": {
+          "min": -250.0,
+          "max": 25.0,
+          "mean": -17.9540863,
+          "std": 54.34774017
+        },
+        "soc": {
+          "min": 0.81857079,
+          "max": 0.81989717,
+          "mean": 0.81952977,
+          "std": 0.00047935
+        },
+        "voltage": {
+          "min": -2.19769287,
+          "max": 3.30565667,
+          "mean": 2.45542765,
+          "std": 1.07132363
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 1248.61169434,
+          "mean": 64.38850403,
+          "std": 186.4500885
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 2.02801085,
+          "mean": 0.10509976,
+          "std": 0.30376118
+        },
+        "Q_rev": {
+          "min": -2.2364316,
+          "max": 22.36433029,
+          "mean": 1.61175311,
+          "std": 4.87092161
+        },
+        "epsilon_lithiation": {
+          "min": -1.158e-05,
+          "max": 3.1e-06,
+          "mean": -7.51e-06,
+          "std": 5.27e-06
+        },
+        "c_s_surface": {
+          "min": 42330.75,
+          "max": 42405.13671875,
+          "mean": 42363.00390625,
+          "std": 21.68774223
+        },
+        "c_s_average": {
+          "min": 42436.47265625,
+          "max": 42449.0625,
+          "mean": 42439.96875,
+          "std": 4.5234704
+        },
+        "overpotential": {
+          "min": -0.00811204,
+          "max": 0.00081474,
+          "mean": -0.00057059,
+          "std": 0.00174539
+        }
+      }
+    },
+    {
+      "filename": "0050_emergency_braking_rep5.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep5",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_bytes": 68662,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 1.32326007,
+          "mean": 0.99758548,
+          "std": 0.52489215
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 5.36e-06,
+          "mean": 2.47e-06,
+          "std": 1.1e-06
+        },
+        "Q": {
+          "min": -521.64440918,
+          "max": 6367335.0,
+          "mean": 330644.75,
+          "std": 956268.875
+        },
+        "current": {
+          "min": -250.0,
+          "max": 25.0,
+          "mean": -17.9540863,
+          "std": 54.34774017
+        },
+        "soc": {
+          "min": 0.88964385,
+          "max": 0.89097017,
+          "mean": 0.89060277,
+          "std": 0.00047935
+        },
+        "voltage": {
+          "min": -2.20384216,
+          "max": 3.30156279,
+          "mean": 2.45106149,
+          "std": 1.07171953
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 1248.61096191,
+          "mean": 64.38809967,
+          "std": 186.44927979
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 2.49166036,
+          "mean": 0.12908614,
+          "std": 0.37309468
+        },
+        "Q_rev": {
+          "min": -2.2364316,
+          "max": 22.3643322,
+          "mean": 1.61175501,
+          "std": 4.87092495
+        },
+        "epsilon_lithiation": {
+          "min": -1.158e-05,
+          "max": 3.1e-06,
+          "mean": -7.51e-06,
+          "std": 5.27e-06
+        },
+        "c_s_surface": {
+          "min": 46009.84375,
+          "max": 46084.23046875,
+          "mean": 46042.1015625,
+          "std": 21.68758392
+        },
+        "c_s_average": {
+          "min": 46120.6640625,
+          "max": 46133.25390625,
+          "mean": 46124.16015625,
+          "std": 4.52345848
+        },
+        "overpotential": {
+          "min": -0.00996664,
+          "max": 0.00100301,
+          "mean": -0.00070022,
+          "std": 0.00214393
+        }
+      }
+    },
+    {
+      "filename": "0051_emergency_braking_rep6.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep6",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_bytes": 68662,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 1.32311714,
+          "mean": 0.99747729,
+          "std": 0.52483571
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 5.36e-06,
+          "mean": 2.47e-06,
+          "std": 1.1e-06
+        },
+        "Q": {
+          "min": -521.70172119,
+          "max": 6366633.0,
+          "mean": 330608.96875,
+          "std": 956164.9375
+        },
+        "current": {
+          "min": -250.0,
+          "max": 25.0,
+          "mean": -17.9540863,
+          "std": 54.34774017
+        },
+        "soc": {
+          "min": 0.87369472,
+          "max": 0.8750211,
+          "mean": 0.8746537,
+          "std": 0.00047935
+        },
+        "voltage": {
+          "min": -2.20268559,
+          "max": 3.30209732,
+          "mean": 2.45168281,
+          "std": 1.07159972
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 1248.61120605,
+          "mean": 64.38822174,
+          "std": 186.44952393
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 2.35101557,
+          "mean": 0.12181157,
+          "std": 0.35206777
+        },
+        "Q_rev": {
+          "min": -2.2364316,
+          "max": 22.3643322,
+          "mean": 1.61175442,
+          "std": 4.870924
+        },
+        "epsilon_lithiation": {
+          "min": -1.158e-05,
+          "max": 3.1e-06,
+          "mean": -7.51e-06,
+          "std": 5.27e-06
+        },
+        "c_s_surface": {
+          "min": 45184.2421875,
+          "max": 45258.625,
+          "mean": 45216.49609375,
+          "std": 21.68758965
+        },
+        "c_s_average": {
+          "min": 45293.9140625,
+          "max": 45306.50390625,
+          "mean": 45297.40625,
+          "std": 4.52342653
+        },
+        "overpotential": {
+          "min": -0.00940406,
+          "max": 0.00094575,
+          "mean": -0.00066094,
+          "std": 0.00202305
+        }
+      }
+    },
+    {
+      "filename": "0052_emergency_braking_rep7.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep7",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_bytes": 68662,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 1.32234013,
+          "mean": 0.99688905,
+          "std": 0.52452874
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 5.35e-06,
+          "mean": 2.46e-06,
+          "std": 1.1e-06
+        },
+        "Q": {
+          "min": -522.01226807,
+          "max": 6362815.5,
+          "mean": 330414.5625,
+          "std": 955600.0
+        },
+        "current": {
+          "min": -250.0,
+          "max": 25.0,
+          "mean": -17.9540863,
+          "std": 54.34774017
+        },
+        "soc": {
+          "min": 0.5839963,
+          "max": 0.58532262,
+          "mean": 0.58495522,
+          "std": 0.00047935
+        },
+        "voltage": {
+          "min": -2.15494418,
+          "max": 3.34642768,
+          "mean": 2.49640417,
+          "std": 1.07094228
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 1248.61230469,
+          "mean": 64.38889313,
+          "std": 186.45083618
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.58651483,
+          "mean": 0.0822662,
+          "std": 0.23773868
+        },
+        "Q_rev": {
+          "min": -2.23643136,
+          "max": 22.36432838,
+          "mean": 1.61175096,
+          "std": 4.8709178
+        },
+        "epsilon_lithiation": {
+          "min": -1.158e-05,
+          "max": 3.1e-06,
+          "mean": -7.51e-06,
+          "std": 5.27e-06
+        },
+        "c_s_surface": {
+          "min": 30188.0,
+          "max": 30262.38671875,
+          "mean": 30220.25195312,
+          "std": 21.68786049
+        },
+        "c_s_average": {
+          "min": 30276.90429688,
+          "max": 30289.49414062,
+          "mean": 30280.40039062,
+          "std": 4.52345467
+        },
+        "overpotential": {
+          "min": -0.00634606,
+          "max": 0.00063665,
+          "mean": -0.00044701,
+          "std": 0.00136606
+        }
+      }
+    },
+    {
+      "filename": "0053_emergency_braking_rep8.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep8",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_bytes": 68662,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 1.32248986,
+          "mean": 0.9970023,
+          "std": 0.52458793
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 5.35e-06,
+          "mean": 2.46e-06,
+          "std": 1.1e-06
+        },
+        "Q": {
+          "min": -521.95245361,
+          "max": 6363537.5,
+          "mean": 330452.0,
+          "std": 955708.125
+        },
+        "current": {
+          "min": -250.0,
+          "max": 25.0,
+          "mean": -17.9540863,
+          "std": 54.34774017
+        },
+        "soc": {
+          "min": 0.28442937,
+          "max": 0.28575572,
+          "mean": 0.28538829,
+          "std": 0.00047935
+        },
+        "voltage": {
+          "min": -2.06324339,
+          "max": 3.43868232,
+          "mean": 2.58834624,
+          "std": 1.07104874
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 1248.61206055,
+          "mean": 64.38876343,
+          "std": 186.4506073
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.73109579,
+          "mean": 0.08988364,
+          "std": 0.2596336
+        },
+        "Q_rev": {
+          "min": -2.23643136,
+          "max": 22.36433029,
+          "mean": 1.61175168,
+          "std": 4.87091923
+        },
+        "epsilon_lithiation": {
+          "min": -1.158e-05,
+          "max": 3.1e-06,
+          "mean": -7.51e-06,
+          "std": 5.27e-06
+        },
+        "c_s_surface": {
+          "min": 14680.91894531,
+          "max": 14755.3046875,
+          "mean": 14713.171875,
+          "std": 21.68780899
+        },
+        "c_s_average": {
+          "min": 14748.34472656,
+          "max": 14760.93457031,
+          "mean": 14751.83886719,
+          "std": 4.52343035
+        },
+        "overpotential": {
+          "min": -0.00692438,
+          "max": 0.00069529,
+          "mean": -0.00048873,
+          "std": 0.00149243
+        }
+      }
+    },
+    {
+      "filename": "0054_emergency_braking_rep9.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep9",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_bytes": 68662,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 1.32233286,
+          "mean": 0.99688357,
+          "std": 0.52452588
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 5.35e-06,
+          "mean": 2.46e-06,
+          "std": 1.1e-06
+        },
+        "Q": {
+          "min": -522.01513672,
+          "max": 6362779.5,
+          "mean": 330412.75,
+          "std": 955594.625
+        },
+        "current": {
+          "min": -250.0,
+          "max": 25.0,
+          "mean": -17.9540863,
+          "std": 54.34774017
+        },
+        "soc": {
+          "min": 0.56954741,
+          "max": 0.57087374,
+          "mean": 0.57050633,
+          "std": 0.00047935
+        },
+        "voltage": {
+          "min": -2.1516068,
+          "max": 3.34973288,
+          "mean": 2.49971199,
+          "std": 1.0709362
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 1248.61230469,
+          "mean": 64.38890076,
+          "std": 186.45085144
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.57929981,
+          "mean": 0.08189505,
+          "std": 0.23666354
+        },
+        "Q_rev": {
+          "min": -2.23643136,
+          "max": 22.36432838,
+          "mean": 1.61175096,
+          "std": 4.8709178
+        },
+        "epsilon_lithiation": {
+          "min": -1.158e-05,
+          "max": 3.1e-06,
+          "mean": -7.51e-06,
+          "std": 5.27e-06
+        },
+        "c_s_surface": {
+          "min": 29440.05273438,
+          "max": 29514.43945312,
+          "mean": 29472.30859375,
+          "std": 21.68784142
+        },
+        "c_s_average": {
+          "min": 29527.921875,
+          "max": 29540.51171875,
+          "mean": 29531.41601562,
+          "std": 4.52347755
+        },
+        "overpotential": {
+          "min": -0.0063172,
+          "max": 0.00063375,
+          "mean": -0.000445,
+          "std": 0.00135989
+        }
+      }
+    },
+    {
+      "filename": "0055_emergency_braking_rep10.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep10",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_bytes": 68666,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 1.32235122,
+          "mean": 0.99689734,
+          "std": 0.52453315
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 5.35e-06,
+          "mean": 2.46e-06,
+          "std": 1.1e-06
+        },
+        "Q": {
+          "min": -522.0078125,
+          "max": 6362865.0,
+          "mean": 330417.3125,
+          "std": 955607.75
+        },
+        "current": {
+          "min": -250.0,
+          "max": 25.0,
+          "mean": -17.9540863,
+          "std": 54.34774017
+        },
+        "soc": {
+          "min": 0.39857563,
+          "max": 0.39990199,
+          "mean": 0.39953458,
+          "std": 0.00047935
+        },
+        "voltage": {
+          "min": -2.10825038,
+          "max": 3.3931458,
+          "mean": 2.54306483,
+          "std": 1.07094717
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 1248.61218262,
+          "mean": 64.3888855,
+          "std": 186.45082092
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.59641123,
+          "mean": 0.08283018,
+          "std": 0.23932034
+        },
+        "Q_rev": {
+          "min": -2.23643136,
+          "max": 22.36432838,
+          "mean": 1.61175096,
+          "std": 4.87091827
+        },
+        "epsilon_lithiation": {
+          "min": -1.158e-05,
+          "max": 3.1e-06,
+          "mean": -7.51e-06,
+          "std": 5.27e-06
+        },
+        "c_s_surface": {
+          "min": 20589.69921875,
+          "max": 20664.0859375,
+          "mean": 20621.95117188,
+          "std": 21.68787956
+        },
+        "c_s_average": {
+          "min": 20665.30859375,
+          "max": 20677.90039062,
+          "mean": 20668.8046875,
+          "std": 4.5234375
+        },
+        "overpotential": {
+          "min": -0.00638564,
+          "max": 0.00064079,
+          "mean": -0.00045024,
+          "std": 0.00137537
+        }
+      }
+    },
+    {
+      "filename": "0056_emergency_braking_rep11.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep11",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_bytes": 68666,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 1.32233965,
+          "mean": 0.9968887,
+          "std": 0.52452856
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 5.35e-06,
+          "mean": 2.46e-06,
+          "std": 1.1e-06
+        },
+        "Q": {
+          "min": -522.01239014,
+          "max": 6362809.0,
+          "mean": 330414.4375,
+          "std": 955599.4375
+        },
+        "current": {
+          "min": -250.0,
+          "max": 25.0,
+          "mean": -17.9540863,
+          "std": 54.34774017
+        },
+        "soc": {
+          "min": 0.41723171,
+          "max": 0.41855806,
+          "mean": 0.41819066,
+          "std": 0.00047935
+        },
+        "voltage": {
+          "min": -2.11365986,
+          "max": 3.38769197,
+          "mean": 2.53763008,
+          "std": 1.07093871
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 1248.61230469,
+          "mean": 64.38889313,
+          "std": 186.45083618
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.58522332,
+          "mean": 0.08224288,
+          "std": 0.23763022
+        },
+        "Q_rev": {
+          "min": -2.23643136,
+          "max": 22.36432838,
+          "mean": 1.61175096,
+          "std": 4.8709178
+        },
+        "epsilon_lithiation": {
+          "min": -1.158e-05,
+          "max": 3.1e-06,
+          "mean": -7.51e-06,
+          "std": 5.27e-06
+        },
+        "c_s_surface": {
+          "min": 21555.4296875,
+          "max": 21629.81640625,
+          "mean": 21587.68359375,
+          "std": 21.68782425
+        },
+        "c_s_average": {
+          "min": 21632.37695312,
+          "max": 21644.96875,
+          "mean": 21635.87304688,
+          "std": 4.52344275
+        },
+        "overpotential": {
+          "min": -0.00634089,
+          "max": 0.00063626,
+          "mean": -0.00044703,
+          "std": 0.00136562
+        }
+      }
+    },
+    {
+      "filename": "0057_emergency_braking_rep12.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep12",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_bytes": 68666,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 1.32259905,
+          "mean": 0.99708509,
+          "std": 0.52463102
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 5.35e-06,
+          "mean": 2.47e-06,
+          "std": 1.1e-06
+        },
+        "Q": {
+          "min": -521.90893555,
+          "max": 6364088.0,
+          "mean": 330479.3125,
+          "std": 955788.3125
+        },
+        "current": {
+          "min": -250.0,
+          "max": 25.0,
+          "mean": -17.9540863,
+          "std": 54.34774017
+        },
+        "soc": {
+          "min": 0.76408881,
+          "max": 0.76541519,
+          "mean": 0.76504779,
+          "std": 0.00047935
+        },
+        "voltage": {
+          "min": -2.19066167,
+          "max": 3.3118546,
+          "mean": 2.46171975,
+          "std": 1.07116306
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 1248.61193848,
+          "mean": 64.38866425,
+          "std": 186.45040894
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.84141052,
+          "mean": 0.09544387,
+          "std": 0.27584794
+        },
+        "Q_rev": {
+          "min": -2.23643136,
+          "max": 22.36433029,
+          "mean": 1.61175215,
+          "std": 4.87092018
+        },
+        "epsilon_lithiation": {
+          "min": -1.158e-05,
+          "max": 3.1e-06,
+          "mean": -7.51e-06,
+          "std": 5.27e-06
+        },
+        "c_s_surface": {
+          "min": 39510.4921875,
+          "max": 39584.875,
+          "mean": 39542.7421875,
+          "std": 21.6877327
+        },
+        "c_s_average": {
+          "min": 39612.3046875,
+          "max": 39624.89453125,
+          "mean": 39615.80078125,
+          "std": 4.5234313
+        },
+        "overpotential": {
+          "min": -0.00736564,
+          "max": 0.00073934,
+          "mean": -0.00051834,
+          "std": 0.00158498
+        }
+      }
+    },
+    {
+      "filename": "0058_emergency_braking_rep13.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep13",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_bytes": 68666,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 1.32305193,
+          "mean": 0.99742788,
+          "std": 0.52480996
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 5.36e-06,
+          "mean": 2.47e-06,
+          "std": 1.1e-06
+        },
+        "Q": {
+          "min": -521.72784424,
+          "max": 6366312.5,
+          "mean": 330592.625,
+          "std": 956117.5625
+        },
+        "current": {
+          "min": -250.0,
+          "max": 25.0,
+          "mean": -17.9540863,
+          "std": 54.34774017
+        },
+        "soc": {
+          "min": 0.86514604,
+          "max": 0.86647242,
+          "mean": 0.86610496,
+          "std": 0.00047935
+        },
+        "voltage": {
+          "min": -2.20202637,
+          "max": 3.30247211,
+          "mean": 2.45209622,
+          "std": 1.07154512
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 1248.61132812,
+          "mean": 64.38828278,
+          "std": 186.449646
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 2.28683615,
+          "mean": 0.11849151,
+          "std": 0.34247109
+        },
+        "Q_rev": {
+          "min": -2.2364316,
+          "max": 22.36433029,
+          "mean": 1.6117543,
+          "std": 4.87092352
+        },
+        "epsilon_lithiation": {
+          "min": -1.158e-05,
+          "max": 3.1e-06,
+          "mean": -7.51e-06,
+          "std": 5.27e-06
+        },
+        "c_s_surface": {
+          "min": 44741.71875,
+          "max": 44816.10546875,
+          "mean": 44773.97265625,
+          "std": 21.68762016
+        },
+        "c_s_average": {
+          "min": 44850.77734375,
+          "max": 44863.37109375,
+          "mean": 44854.2734375,
+          "std": 4.52344894
+        },
+        "overpotential": {
+          "min": -0.00914734,
+          "max": 0.00091966,
+          "mean": -0.000643,
+          "std": 0.00196788
+        }
+      }
+    },
+    {
+      "filename": "0059_emergency_braking_rep14.npz",
+      "cycle": "emergency_braking",
+      "run_id": "emergency_braking_rep14",
+      "n_timesteps": 1000,
+      "duration_s": 9.99,
+      "size_bytes": 68666,
+      "channels_available": [
+        "delta_lambda",
+        "T_true",
+        "epsilon_true",
+        "Q",
+        "current",
+        "soc",
+        "voltage",
+        "Q_ohm",
+        "Q_rxn",
+        "Q_rev",
+        "epsilon_lithiation",
+        "c_s_surface",
+        "c_s_average",
+        "overpotential"
+      ],
+      "channel_stats": {
+        "delta_lambda": {
+          "min": -0.0,
+          "max": 0.0,
+          "mean": 0.0,
+          "std": 0.0
+        },
+        "T_true": {
+          "min": 0.0,
+          "max": 1.3225857,
+          "mean": 0.99707502,
+          "std": 0.52462572
+        },
+        "epsilon_true": {
+          "min": 0.0,
+          "max": 5.35e-06,
+          "mean": 2.47e-06,
+          "std": 1.1e-06
+        },
+        "Q": {
+          "min": -521.91424561,
+          "max": 6364023.0,
+          "mean": 330476.0,
+          "std": 955778.625
+        },
+        "current": {
+          "min": -250.0,
+          "max": 25.0,
+          "mean": -17.9540863,
+          "std": 54.34774017
+        },
+        "soc": {
+          "min": 0.75912499,
+          "max": 0.76045138,
+          "mean": 0.76008397,
+          "std": 0.00047935
+        },
+        "voltage": {
+          "min": -2.18991208,
+          "max": 3.31254554,
+          "mean": 2.46241689,
+          "std": 1.07115173
+        },
+        "Q_ohm": {
+          "min": 0.0,
+          "max": 1248.61193848,
+          "mean": 64.3886795,
+          "std": 186.45042419
+        },
+        "Q_rxn": {
+          "min": 0.0,
+          "max": 1.82832444,
+          "mean": 0.09476674,
+          "std": 0.27389041
+        },
+        "Q_rev": {
+          "min": -2.23643136,
+          "max": 22.36433029,
+          "mean": 1.61175215,
+          "std": 4.87092018
+        },
+        "epsilon_lithiation": {
+          "min": -1.158e-05,
+          "max": 3.1e-06,
+          "mean": -7.51e-06,
+          "std": 5.27e-06
+        },
+        "c_s_surface": {
+          "min": 39253.5390625,
+          "max": 39327.92578125,
+          "mean": 39285.79296875,
+          "std": 21.68778419
+        },
+        "c_s_average": {
+          "min": 39355.0,
+          "max": 39367.58984375,
+          "mean": 39358.48828125,
+          "std": 4.52345943
+        },
+        "overpotential": {
+          "min": -0.0073133,
+          "max": 0.00073406,
+          "mean": -0.00051467,
+          "std": 0.00157373
+        }
+      }
+    }
+  ]
+}
